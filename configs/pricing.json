@@ -1,0 +1,6 @@
+{
+  "_source": "https://api-docs.deepseek.com/quick_start/pricing (accessed 2026-09-27); USD per 1M tokens, peak rates; off-peak = 0.5x",
+  "_peak_hours_utc": "01:00-04:00 and 06:00-10:00, Mon-Fri, excluding Chinese public holidays",
+  "deepseek-flash": {"input_hit": 0.006, "input_miss": 0.30, "output": 1.20},
+  "deepseek-v4-pro": {"input_hit": 0.044, "input_miss": 1.32, "output": 3.96}
+}

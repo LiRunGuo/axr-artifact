@@ -1,0 +1,253 @@
+{
+ "DS4c": [
+  {
+   "sql": "SELECT i_brand, t_hour, t_minute, SUM(ext_sales) AS total FROM (SELECT i.i_brand, t.t_hour, t.t_minute, ws.ws_ext_sales_price AS ext_sales FROM web_sales AS ws JOIN item AS i ON ws.ws_item_sk = i.i_item_sk JOIN time_dim AS t ON ws.ws_sold_time_sk = t.t_time_sk JOIN date_dim AS d ON ws.ws_sold_date_sk = d.d_date_sk WHERE i.i_manager_id = 1 AND d.d_year = 1999 AND d.d_moy = 11 AND t.t_meal_time IN ('breakfast', 'dinner') UNION ALL SELECT i.i_brand, t.t_hour, t.t_minute, cs.cs_ext_sales_price FROM catalog_sales AS cs JOIN item AS i ON cs.cs_item_sk = i.i_item_sk JOIN time_dim AS t ON cs.cs_sold_time_sk = t.t_time_sk JOIN date_dim AS d ON cs.cs_sold_date_sk = d.d_date_sk WHERE i.i_manager_id = 1 AND d.d_year = 1999 AND d.d_moy = 11 AND t.t_meal_time IN ('breakfast', 'dinner') UNION ALL SELECT i.i_brand, t.t_hour, t.t_minute, ss.ss_ext_sales_price FROM store_sales AS ss JOIN item AS i ON ss.ss_item_sk = i.i_item_sk JOIN time_dim AS t ON ss.ss_sold_time_sk = t.t_time_sk JOIN date_dim AS d ON ss.ss_sold_date_sk = d.d_date_sk WHERE i.i_manager_id = 1 AND d.d_year = 1999 AND d.d_moy = 11 AND t.t_meal_time IN ('breakfast', 'dinner')) AS x GROUP BY i_brand, t_hour, t_minute ORDER BY total DESC LIMIT 10",
+   "c0_digests": [
+    "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+   ],
+   "reuse_digests": {
+    "8d4e06b482a6ae5ad9f9d10221e037f553c70a44": [
+     "C6_r1",
+     "C6_r2",
+     "C6_r3"
+    ]
+   },
+   "limit": 10,
+   "rows_before_tie": 0,
+   "tied_rows": 62,
+   "chosen_from_tie": 10,
+   "valid_answers": 107518933731,
+   "boundary_key": [
+    "None"
+   ],
+   "observed_valid": null,
+   "axr_off_digests_by_workers": {
+    "0": [
+     "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+    ],
+    "2": [
+     "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+    ],
+    "4": [
+     "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+    ]
+   }
+  },
+  {
+   "sql": "SELECT i_brand, t_hour, t_minute, total FROM (SELECT i_brand, t_hour, t_minute, SUM(ext_sales) AS total FROM (SELECT i.i_brand, t.t_hour, t.t_minute, ws.ws_ext_sales_price AS ext_sales FROM web_sales AS ws JOIN item AS i ON ws.ws_item_sk = i.i_item_sk JOIN time_dim AS t ON ws.ws_sold_time_sk = t.t_time_sk JOIN date_dim AS d ON ws.ws_sold_date_sk = d.d_date_sk WHERE i.i_manager_id = 1 AND d.d_year = 1999 AND d.d_moy = 11 AND t.t_meal_time IN ('breakfast', 'dinner') UNION ALL SELECT i.i_brand, t.t_hour, t.t_minute, cs.cs_ext_sales_price FROM catalog_sales AS cs JOIN item AS i ON cs.cs_item_sk = i.i_item_sk JOIN time_dim AS t ON cs.cs_sold_time_sk = t.t_time_sk JOIN date_dim AS d ON cs.cs_sold_date_sk = d.d_date_sk WHERE i.i_manager_id = 1 AND d.d_year = 1999 AND d.d_moy = 11 AND t.t_meal_time IN ('breakfast', 'dinner') UNION ALL SELECT i.i_brand, t.t_hour, t.t_minute, ss.ss_ext_sales_price FROM store_sales AS ss JOIN item AS i ON ss.ss_item_sk = i.i_item_sk JOIN time_dim AS t ON ss.ss_sold_time_sk = t.t_time_sk JOIN date_dim AS d ON ss.ss_sold_date_sk = d.d_date_sk WHERE i.i_manager_id = 1 AND d.d_year = 1999 AND d.d_moy = 11 AND t.t_meal_time IN ('breakfast', 'dinner')) AS x GROUP BY i_brand, t_hour, t_minute) AS y ORDER BY total DESC LIMIT 10",
+   "c0_digests": [
+    "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+   ],
+   "reuse_digests": {
+    "8d4e06b482a6ae5ad9f9d10221e037f553c70a44": [
+     "C6_r1",
+     "C6_r2",
+     "C6_r3"
+    ]
+   },
+   "limit": 10,
+   "rows_before_tie": 0,
+   "tied_rows": 62,
+   "chosen_from_tie": 10,
+   "valid_answers": 107518933731,
+   "boundary_key": [
+    "None"
+   ],
+   "observed_valid": null,
+   "axr_off_digests_by_workers": {
+    "0": [
+     "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+    ],
+    "2": [
+     "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+    ],
+    "4": [
+     "3ac443e1d4e3d91ec48be8f26b0c49e0a9d32524"
+    ]
+   }
+  }
+ ],
+ "DS4cR2": [
+  {
+   "sql": "SELECT i_item_id, ca_state, AVG(ss_quantity) AS avg_qty, AVG(ss_list_price) AS avg_list_price, AVG(ss_coupon_amt) AS avg_coupon, AVG(ss_sales_price) AS avg_sales_price FROM store_sales AS ss JOIN customer_demographics AS cd ON ss.ss_cdemo_sk = cd.cd_demo_sk JOIN customer_address AS ca ON ss.ss_addr_sk = ca.ca_address_sk JOIN date_dim AS d ON ss.ss_sold_date_sk = d.d_date_sk JOIN item AS i ON ss.ss_item_sk = i.i_item_sk WHERE cd.cd_gender = 'M' AND cd.cd_marital_status = 'S' AND cd.cd_education_status = 'College' AND d.d_year = 2002 AND ca.ca_state = 'TN' GROUP BY GROUPING SETS ((i_item_id, ca_state), (i_item_id), ()) ORDER BY i_item_id NULLS FIRST, ca_state NULLS FIRST LIMIT 100",
+   "c0_digests": [
+    "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90"
+   ],
+   "reuse_digests": {
+    "91f66421b45ba9cb928e64ec5186a3371de85f0b": [
+     "C1_r2",
+     "C1_r3",
+     "C1i_r1"
+    ]
+   },
+   "limit": 100,
+   "rows_before_tie": 99,
+   "tied_rows": 2,
+   "chosen_from_tie": 1,
+   "valid_answers": 2,
+   "boundary_key": [
+    "AAAAAAAAAEOEBAAA"
+   ],
+   "observed_valid": {
+    "91f66421b45ba9cb928e64ec5186a3371de85f0b": true,
+    "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90": true
+   },
+   "axr_off_digests_by_workers": {
+    "0": [
+     "91f66421b45ba9cb928e64ec5186a3371de85f0b"
+    ],
+    "2": [
+     "91f66421b45ba9cb928e64ec5186a3371de85f0b"
+    ],
+    "4": [
+     "91f66421b45ba9cb928e64ec5186a3371de85f0b",
+     "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90"
+    ]
+   }
+  },
+  {
+   "sql": "SELECT i.i_item_id AS item, ca.ca_state AS state, AVG(ss.ss_quantity) AS avg_qty, AVG(ss.ss_list_price) AS avg_list_price, AVG(ss.ss_coupon_amt) AS avg_coupon, AVG(ss.ss_sales_price) AS avg_sales_price FROM store_sales AS ss JOIN date_dim AS d ON ss.ss_sold_date_sk = d.d_date_sk JOIN customer_demographics AS cd ON ss.ss_cdemo_sk = cd.cd_demo_sk JOIN customer_address AS ca ON ss.ss_addr_sk = ca.ca_address_sk JOIN item AS i ON ss.ss_item_sk = i.i_item_sk WHERE d.d_year = 2002 AND ca.ca_state = 'TN' AND cd.cd_gender = 'M' AND cd.cd_marital_status = 'S' AND cd.cd_education_status = 'College' GROUP BY GROUPING SETS ((i.i_item_id, ca.ca_state), (i.i_item_id), ()) ORDER BY item NULLS FIRST, state NULLS FIRST LIMIT 100",
+   "c0_digests": [
+    "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90"
+   ],
+   "reuse_digests": {
+    "91f66421b45ba9cb928e64ec5186a3371de85f0b": [
+     "C1_r2",
+     "C1_r3",
+     "C1i_r1"
+    ]
+   },
+   "limit": 100,
+   "rows_before_tie": 99,
+   "tied_rows": 2,
+   "chosen_from_tie": 1,
+   "valid_answers": 2,
+   "boundary_key": [
+    "AAAAAAAAAEOEBAAA"
+   ],
+   "observed_valid": {
+    "91f66421b45ba9cb928e64ec5186a3371de85f0b": true,
+    "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90": true
+   },
+   "axr_off_digests_by_workers": {
+    "0": [
+     "91f66421b45ba9cb928e64ec5186a3371de85f0b"
+    ],
+    "2": [
+     "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90"
+    ],
+    "4": [
+     "9b5afe4ac446bbd21dbf97300a5fe9e0e4c02c90"
+    ]
+   }
+  }
+ ],
+ "DS4cPro": [
+  {
+   "sql": "SELECT c.c_last_name, c.c_first_name, ca.ca_city, s.s_city, ss.ss_ticket_number, ss.ss_ext_sales_price, ss.ss_ext_tax, ss.ss_ext_list_price FROM store_sales AS ss JOIN customer AS c ON c.c_customer_sk = ss.ss_customer_sk JOIN customer_address AS ca ON ca.ca_address_sk = c.c_current_addr_sk JOIN household_demographics AS hd ON hd.hd_demo_sk = c.c_current_hdemo_sk JOIN store AS s ON s.s_store_sk = ss.ss_store_sk JOIN date_dim AS d ON d.d_date_sk = ss.ss_sold_date_sk WHERE ca.ca_city <> s.s_city AND d.d_dom IN (1, 2) AND d.d_year IN (1999, 2000, 2001) AND s.s_city IN ('Fairview', 'Midway') AND (hd.hd_dep_count = 4 OR hd.hd_vehicle_count = 3) ORDER BY c.c_last_name NULLS FIRST, ss.ss_ticket_number NULLS FIRST LIMIT 100",
+   "c0_digests": [
+    "39be1934766e599ad0dae8c6ed71091cafdfd76e",
+    "785916cc2e94811f608d8a1f08088ddff16c8bec",
+    "87e249fa80aee6c39d18b8d4ec4b44e0f2d35ee2",
+    "bc045c55fb5eb85fefc59f24fed99051e33ece9b"
+   ],
+   "reuse_digests": {
+    "5c0ec87dc761990ec00c4e4e76e3d861ff6dbe80": [
+     "C1_r2"
+    ],
+    "4cefb85d25500b5398c9c787936e92c837f8e41b": [
+     "C1_r3",
+     "C1i_r2",
+     "C6_r3"
+    ],
+    "869745ffd59e4b8ed7cfdc7d1eff212953d267ef": [
+     "C1_r1"
+    ],
+    "5b5945c702fe88190508568760818dc06e7cabca": [
+     "C1i_r3"
+    ],
+    "8ac68d510967da833a4bb524250dee4346b45ddc": [
+     "C6_r2"
+    ],
+    "0c52490490b37e37137d47d283a4ceeef509f421": [
+     "C6_r1"
+    ]
+   },
+   "note": "C0 runs differ from each other"
+  }
+ ],
+ "DS4c_C6_replay_71_1": {
+  "statements": [
+   {
+    "i": 0,
+    "rows": 17,
+    "digest": "bfda2cd3ca6bc9da7656b1eb804ade16e3f14e48",
+    "planned_reuse": 0,
+    "planned_store": 0
+   },
+   {
+    "i": 1,
+    "rows": 4,
+    "digest": "adc203daa59016767b54c286c3dc69a3a803b98e",
+    "planned_reuse": 0,
+    "planned_store": 0
+   },
+   {
+    "i": 2,
+    "rows": 1,
+    "digest": "94dd36d7f44f9584896e59e4d3d2fc912aac1326",
+    "planned_reuse": 0,
+    "planned_store": 0
+   },
+   {
+    "i": 3,
+    "rows": 34,
+    "digest": "b1f1a23b0bb82a6f91296733d137ecf248c6581b",
+    "planned_reuse": 0,
+    "planned_store": 0
+   },
+   {
+    "i": 4,
+    "rows": 10,
+    "digest": "7db4e18cb4a27b3949c2c0bc2250e7e22f309f9b",
+    "planned_reuse": 0,
+    "planned_store": 0
+   },
+   {
+    "i": 5,
+    "rows": 9636,
+    "digest": "24e0bc9df2176ce8e21231407e0c10320adf4112",
+    "planned_reuse": 0,
+    "planned_store": 3
+   },
+   {
+    "i": 6,
+    "rows": 1,
+    "digest": "e197e82f56b974661cac79a82d265d0fb5875345",
+    "planned_reuse": 0,
+    "planned_store": 2
+   },
+   {
+    "i": 7,
+    "rows": 1,
+    "digest": "6549837c2de4979b7a4733a262b1c20658c21a0a",
+    "planned_reuse": 0,
+    "planned_store": 2
+   },
+   {
+    "i": 8,
+    "rows": 10,
+    "digest": "8d4e06b482a6ae5ad9f9d10221e037f553c70a44",
+    "planned_reuse": 1,
+    "planned_store": 1
+   }
+  ],
+  "limit": 10,
+  "groups": 9636,
+  "null_total_rows_sorted_first": 62,
+  "answer_rows": 10,
+  "answer_distinct": 10,
+  "answer_all_in_tie": true,
+  "answer_digest": "8d4e06b482a6ae5ad9f9d10221e037f553c70a44"
+ }
+}

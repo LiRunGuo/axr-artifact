@@ -1,0 +1,384 @@
+{
+ "DS4b": {
+  "prefix": "E10",
+  "c0_leave_one_out_per_run": [
+   1,
+   1,
+   1
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C1i": {
+    "per_run": [
+     2,
+     2,
+     1
+    ],
+    "distinct": 2,
+    "ordered_distinct": [
+     "SELECT SUBSTRING(ca_zip FROM 1 FOR 5) AS zip5, COUNT(*) FROM customer_address GROUP BY SUBSTRING(ca_zip FROM 1 FOR 5) ORDER BY COUNT(*) DESC LIMIT 20",
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C2": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C3": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C4": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C5": {
+    "per_run": [
+     2,
+     2,
+     2
+    ],
+    "distinct": 2,
+    "ordered_distinct": [
+     "SELECT SUBSTRING(ca_zip FROM 1 FOR 5) AS zip5, COUNT(*) FROM customer_address GROUP BY SUBSTRING(ca_zip FROM 1 FOR 5) ORDER BY COUNT(*) DESC LIMIT 20",
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C6": {
+    "per_run": [
+     1,
+     1,
+     2
+    ],
+    "distinct": 2,
+    "ordered_distinct": [
+     "SELECT SUBSTRING(ca_zip FROM 1 FOR 5) AS zip5, COUNT(*) FROM customer_address GROUP BY SUBSTRING(ca_zip FROM 1 FOR 5) ORDER BY COUNT(*) DESC LIMIT 20",
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   }
+  }
+ },
+ "DS4bPro": {
+  "prefix": "E10",
+  "c0_leave_one_out_per_run": [
+   0,
+   1,
+   0
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C2": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C3": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C4": {
+    "per_run": [
+     0,
+     0,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "DS4bR2": {
+  "prefix": "E10",
+  "c0_leave_one_out_per_run": [
+   1,
+   1,
+   1
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C2": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C3": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C4": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "N16": {
+  "prefix": "E10",
+  "c0_leave_one_out_per_run": [
+   27,
+   27,
+   27
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C2": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C3": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C4": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "N4": {
+  "prefix": "E10",
+  "c0_leave_one_out_per_run": [
+   14,
+   13,
+   12
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     14,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     13,
+     13,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C2": {
+    "per_run": [
+     14,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C3": {
+    "per_run": [
+     11,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C4": {
+    "per_run": [
+     11,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     14,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     14,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   }
+  }
+ }
+}

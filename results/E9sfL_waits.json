@@ -1,0 +1,76 @@
+{
+ "limit_s": 300,
+ "C0_db_s": {
+  "1": 27392.586448094808,
+  "2": 27834.014721212443,
+  "3": 27715.25793656055
+ },
+ "C1i": {
+  "runs": {
+   "1": {
+    "db_s": 22220.03171786433,
+    "timeouts": 10,
+    "timeout_wait_s": 3004.0415,
+    "timeout_pts_of_c0": 10.966622322036827,
+    "reduction_pct": 18.883046111880518
+   },
+   "2": {
+    "db_s": 21576.344928782433,
+    "timeouts": 9,
+    "timeout_wait_s": 2703.861900000001,
+    "timeout_pts_of_c0": 9.71423607798617,
+    "reduction_pct": 22.4820955766076
+   },
+   "3": {
+    "db_s": 21212.20833483711,
+    "timeouts": 9,
+    "timeout_wait_s": 2705.9837,
+    "timeout_pts_of_c0": 9.763516205383768,
+    "reduction_pct": 23.463788850923695
+   }
+  },
+  "timeouts": 28,
+  "pts_min": 9.71423607798617,
+  "pts_max": 10.966622322036827,
+  "reduction_pct": 21.621500069697895,
+  "reduction_if_no_timeout_wait_pct": 31.765819464878586,
+  "builder_identified": 15,
+  "builder_late_s_min": 205.72492400926131,
+  "builder_late_s_max": 366.5559484439455,
+  "builder_sooner_than_recompute": 12
+ },
+ "C6": {
+  "runs": {
+   "1": {
+    "db_s": 20371.955436681397,
+    "timeouts": 12,
+    "timeout_wait_s": 3604.6273999999994,
+    "timeout_pts_of_c0": 13.159134887938652,
+    "reduction_pct": 25.629675477036617
+   },
+   "2": {
+    "db_s": 20929.828226474114,
+    "timeouts": 12,
+    "timeout_wait_s": 3605.340000000001,
+    "timeout_pts_of_c0": 12.953000262848727,
+    "reduction_pct": 24.804853212485423
+   },
+   "3": {
+    "db_s": 21827.32025010325,
+    "timeouts": 13,
+    "timeout_wait_s": 3906.9814,
+    "timeout_pts_of_c0": 14.09686104651442,
+    "reduction_pct": 21.244390724901873
+   }
+  },
+  "timeouts": 37,
+  "pts_min": 12.953000262848727,
+  "pts_max": 14.09686104651442,
+  "reduction_pct": 23.8875224237738,
+  "reduction_if_no_timeout_wait_pct": 37.290825556646936,
+  "builder_identified": 12,
+  "builder_late_s_min": 51.20648191917235,
+  "builder_late_s_max": 363.53577128806637,
+  "builder_sooner_than_recompute": 10
+ }
+}

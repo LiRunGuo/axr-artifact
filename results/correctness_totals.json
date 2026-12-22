@@ -1,0 +1,198 @@
+{
+ "per_experiment": {
+  "E10/off": {
+   "runs": 20,
+   "stmts": 32232,
+   "digested": 32080
+  },
+  "E10/axr": {
+   "runs": 105,
+   "stmts": 169218,
+   "digested": 168420
+  },
+  "E11/off": {
+   "runs": 8,
+   "stmts": 10972,
+   "digested": 10920
+  },
+  "E11/axr": {
+   "runs": 6,
+   "stmts": 8229,
+   "digested": 8190
+  },
+  "E12/off": {
+   "runs": 12,
+   "stmts": 28188,
+   "digested": 27944
+  },
+  "E12/axr": {
+   "runs": 27,
+   "stmts": 63423,
+   "digested": 62874
+  },
+  "E13/off": {
+   "runs": 21,
+   "stmts": 25606,
+   "digested": 25508
+  },
+  "E13/axr": {
+   "runs": 36,
+   "stmts": 43896,
+   "digested": 43728
+  },
+  "E1/off": {
+   "runs": 8,
+   "stmts": 5157,
+   "digested": 5149
+  },
+  "E1/axr": {
+   "runs": 30,
+   "stmts": 19316,
+   "digested": 19286
+  },
+  "E1v2/off": {
+   "runs": 8,
+   "stmts": 5908,
+   "digested": 5900
+  },
+  "E1v2/axr": {
+   "runs": 30,
+   "stmts": 22155,
+   "digested": 22125
+  },
+  "E2/off": {
+   "runs": 8,
+   "stmts": 5908,
+   "digested": 5900
+  },
+  "E2/axr": {
+   "runs": 36,
+   "stmts": 26586,
+   "digested": 26550
+  },
+  "E3/off": {
+   "runs": 4,
+   "stmts": 8996,
+   "digested": 8940
+  },
+  "E3/axr": {
+   "runs": 9,
+   "stmts": 20241,
+   "digested": 20115
+  },
+  "E4/off": {
+   "runs": 12,
+   "stmts": 19968,
+   "digested": 19860
+  },
+  "E4/axr": {
+   "runs": 21,
+   "stmts": 36495,
+   "digested": 36297
+  },
+  "E5/off": {
+   "runs": 8,
+   "stmts": 5908,
+   "digested": 5900
+  },
+  "E5/axr": {
+   "runs": 36,
+   "stmts": 26586,
+   "digested": 26550
+  },
+  "E6/off": {
+   "runs": 8,
+   "stmts": 5908,
+   "digested": 5900
+  },
+  "E6/axr": {
+   "runs": 18,
+   "stmts": 13293,
+   "digested": 13275
+  },
+  "E7/off": {
+   "runs": 4,
+   "stmts": 3008,
+   "digested": 2976
+  },
+  "E7/axr": {
+   "runs": 12,
+   "stmts": 9024,
+   "digested": 8928
+  },
+  "E9L/off": {
+   "runs": 12,
+   "stmts": 20728,
+   "digested": 20592
+  },
+  "E9L/axr": {
+   "runs": 36,
+   "stmts": 62184,
+   "digested": 61776
+  },
+  "E9/off": {
+   "runs": 20,
+   "stmts": 26636,
+   "digested": 26492
+  },
+  "E9/axr": {
+   "runs": 60,
+   "stmts": 79908,
+   "digested": 79474
+  },
+  "E9pw/off": {
+   "runs": 8,
+   "stmts": 10972,
+   "digested": 10920
+  },
+  "E9pw/axr": {
+   "runs": 12,
+   "stmts": 16458,
+   "digested": 16380
+  },
+  "E9rL/off": {
+   "runs": 12,
+   "stmts": 9956,
+   "digested": 9868
+  },
+  "E9rL/axr": {
+   "runs": 27,
+   "stmts": 22401,
+   "digested": 22203
+  },
+  "E9r/off": {
+   "runs": 24,
+   "stmts": 36280,
+   "digested": 36048
+  },
+  "E9r/axr": {
+   "runs": 54,
+   "stmts": 81630,
+   "digested": 81108
+  },
+  "E9sfL/off": {
+   "runs": 4,
+   "stmts": 2248,
+   "digested": 2244
+  },
+  "E9sfL/axr": {
+   "runs": 6,
+   "stmts": 3372,
+   "digested": 3366
+  },
+  "E9sf/off": {
+   "runs": 4,
+   "stmts": 2248,
+   "digested": 2244
+  },
+  "E9sf/axr": {
+   "runs": 6,
+   "stmts": 3372,
+   "digested": 3366
+  }
+ },
+ "concurrent_axr_on_checked": 724011,
+ "sequential_files": 56,
+ "sequential_statements": 52103,
+ "total_checked": 776114
+}

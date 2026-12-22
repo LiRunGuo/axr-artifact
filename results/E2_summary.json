@@ -1,0 +1,1530 @@
+{
+ "N4": {
+  "C0": {
+   "repeats": {
+    "1": {
+     "db_s": 992.879116844153,
+     "e2e_med_s": 11.650547862052917,
+     "makespan_med_s": 18.011046648025513,
+     "errors": 1,
+     "gb_written": 0.0,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 0,
+      "bytes": 0,
+      "stores": 0,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 0,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 0.0,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 1053.8673848065082,
+     "e2e_med_s": 11.58548891544342,
+     "makespan_med_s": 18.593247652053833,
+     "errors": 1,
+     "gb_written": 0.0,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 0,
+      "bytes": 0,
+      "stores": 0,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 0,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 0.0,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 1013.238134306157,
+     "e2e_med_s": 12.268419623374939,
+     "makespan_med_s": 18.149675130844116,
+     "errors": 1,
+     "gb_written": 0.0,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 0,
+      "bytes": 0,
+      "stores": 0,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 0,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 0.0,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 1019.9948786522727,
+    "e2e_med_s": 11.834818800290426,
+    "makespan_med_s": 18.251323143641155,
+    "gb_written": 0.0,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 0,
+   "reduction_pct": {
+    "db_s": 0.0,
+    "db_s_paired_min": 0.0,
+    "db_s_paired_max": 0.0,
+    "e2e_med_s": 0.0,
+    "e2e_med_s_paired_min": 0.0,
+    "e2e_med_s_paired_max": 0.0,
+    "makespan_med_s": 0.0,
+    "makespan_med_s_paired_min": 0.0,
+    "makespan_med_s_paired_max": 0.0
+   }
+  },
+  "C1": {
+   "repeats": {
+    "1": {
+     "db_s": 730.5103268432431,
+     "e2e_med_s": 9.128268837928772,
+     "makespan_med_s": 14.71251130104065,
+     "errors": 1,
+     "gb_written": 0.0023513510823249817,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 80,
+      "bytes": 2524744,
+      "stores": 80,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 52,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 194596.1,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 713.1548972239252,
+     "e2e_med_s": 9.128028273582458,
+     "makespan_med_s": 14.725315690040588,
+     "errors": 1,
+     "gb_written": 0.0023513510823249817,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 80,
+      "bytes": 2524744,
+      "stores": 80,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 52,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 201248.6,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 694.5802619138267,
+     "e2e_med_s": 8.71573531627655,
+     "makespan_med_s": 16.083858370780945,
+     "errors": 1,
+     "gb_written": 0.0023513510823249817,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 80,
+      "bytes": 2524744,
+      "stores": 80,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 53,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 189672.2,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 712.7484953269983,
+    "e2e_med_s": 8.99067747592926,
+    "makespan_med_s": 15.173895120620728,
+    "gb_written": 0.0023513510823249817,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 42,
+   "reduction_pct": {
+    "db_s": 30.12234568581771,
+    "db_s_paired_min": 26.425048684158458,
+    "db_s_paired_max": 32.329730713237545,
+    "e2e_med_s": 24.031980314657375,
+    "e2e_med_s_paired_min": 21.211540227578784,
+    "e2e_med_s_paired_max": 28.957962118686275,
+    "makespan_med_s": 16.861396835728137,
+    "makespan_med_s_paired_min": 11.382114253673103,
+    "makespan_med_s_paired_max": 20.802885189269173
+   }
+  },
+  "C2": {
+   "repeats": {
+    "1": {
+     "db_s": 863.2483092765324,
+     "e2e_med_s": 10.999686479568481,
+     "makespan_med_s": 15.921924114227295,
+     "errors": 1,
+     "gb_written": 13.992794402875006,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 82,
+      "bytes": 15024648585,
+      "stores": 82,
+      "store_aborts": 3,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 33,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 178318.2,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 908.4704048975836,
+     "e2e_med_s": 11.190550923347473,
+     "makespan_med_s": 16.477083802223206,
+     "errors": 1,
+     "gb_written": 13.992778224870563,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 82,
+      "bytes": 15024631214,
+      "stores": 82,
+      "store_aborts": 3,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 32,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 181529.2,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 830.7309580573346,
+     "e2e_med_s": 10.323991298675537,
+     "makespan_med_s": 14.674639344215393,
+     "errors": 1,
+     "gb_written": 13.992771172896028,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 82,
+      "bytes": 15024623642,
+      "stores": 82,
+      "store_aborts": 3,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 35,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 152581.6,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 867.4832240771502,
+    "e2e_med_s": 10.83807623386383,
+    "makespan_med_s": 15.691215753555298,
+    "gb_written": 13.992781266880533,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 42,
+   "reduction_pct": {
+    "db_s": 14.952198071488098,
+    "db_s_paired_min": 13.056051373066403,
+    "db_s_paired_max": 18.01226879146226,
+    "e2e_med_s": 8.422119368672853,
+    "e2e_med_s_paired_min": 3.408902248134704,
+    "e2e_med_s_paired_max": 15.849052970071998,
+    "makespan_med_s": 14.02696872954009,
+    "makespan_med_s_paired_min": 11.381356766884531,
+    "makespan_med_s_paired_max": 19.14654538759837
+   }
+  },
+  "C3": {
+   "repeats": {
+    "1": {
+     "db_s": 854.3942989250645,
+     "e2e_med_s": 10.364058494567871,
+     "makespan_med_s": 15.89404296875,
+     "errors": 1,
+     "gb_written": 13.99278077762574,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 78,
+      "bytes": 15024633955,
+      "stores": 78,
+      "store_aborts": 3,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 40,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 175978.0,
+      "superset_hits": 6,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 862.8547673618887,
+     "e2e_med_s": 10.469111442565918,
+     "makespan_med_s": 15.608309864997864,
+     "errors": 1,
+     "gb_written": 13.992768129333854,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 78,
+      "bytes": 15024620374,
+      "stores": 78,
+      "store_aborts": 3,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 39,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 176541.6,
+      "superset_hits": 6,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 859.907712708693,
+     "e2e_med_s": 10.58193552494049,
+     "makespan_med_s": 16.24239432811737,
+     "errors": 1,
+     "gb_written": 13.99277966003865,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 78,
+      "bytes": 15024632755,
+      "stores": 78,
+      "store_aborts": 3,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 39,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 180895.4,
+      "superset_hits": 6,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 859.0522596652154,
+    "e2e_med_s": 10.471701820691427,
+    "makespan_med_s": 15.914915720621744,
+    "gb_written": 13.992776188999414,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 42,
+   "reduction_pct": {
+    "db_s": 15.778767360058922,
+    "db_s_paired_min": 13.947802463532499,
+    "db_s_paired_max": 18.124919719352526,
+    "e2e_med_s": 11.51785255525457,
+    "e2e_med_s_paired_min": 9.635997936948304,
+    "e2e_med_s_paired_max": 13.746547234341422,
+    "makespan_med_s": 12.801304347260034,
+    "makespan_med_s_paired_min": 10.508622269968093,
+    "makespan_med_s_paired_max": 16.05388065019534
+   }
+  },
+  "C4": {
+   "repeats": {
+    "1": {
+     "db_s": 707.3284479971044,
+     "e2e_med_s": 8.74295175075531,
+     "makespan_med_s": 15.147501111030579,
+     "errors": 1,
+     "gb_written": 15.782375528477132,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 183,
+      "bytes": 16946196687,
+      "stores": 183,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 73,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 275183.6,
+      "superset_hits": 12,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 699.3653560697567,
+     "e2e_med_s": 8.918237209320068,
+     "makespan_med_s": 15.014309644699097,
+     "errors": 1,
+     "gb_written": 15.7823490165174,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 183,
+      "bytes": 16946168220,
+      "stores": 183,
+      "store_aborts": 7,
+      "abort_partial": 7,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 72,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 286919.5,
+      "superset_hits": 13,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 676.9853489268571,
+     "e2e_med_s": 8.493515610694885,
+     "makespan_med_s": 14.910387635231018,
+     "errors": 1,
+     "gb_written": 15.782332041300833,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 183,
+      "bytes": 16946149993,
+      "stores": 183,
+      "store_aborts": 7,
+      "abort_partial": 7,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 73,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 266792.2,
+      "superset_hits": 13,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 694.5597176645728,
+    "e2e_med_s": 8.718234856923422,
+    "makespan_med_s": 15.02406613032023,
+    "gb_written": 15.78235219543179,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 42,
+   "reduction_pct": {
+    "db_s": 31.905568135567506,
+    "db_s_paired_min": 28.759862505182497,
+    "db_s_paired_max": 33.6382009584478,
+    "e2e_med_s": 26.33402332522846,
+    "e2e_med_s_paired_min": 23.022349126482823,
+    "e2e_med_s_paired_max": 30.76927696121311,
+    "makespan_med_s": 17.682318086868765,
+    "makespan_med_s_paired_min": 15.898829162761919,
+    "makespan_med_s_paired_max": 19.2485899953008
+   }
+  },
+  "C5": {
+   "repeats": {
+    "1": {
+     "db_s": 673.8153253125492,
+     "e2e_med_s": 8.572516083717346,
+     "makespan_med_s": 14.321189761161804,
+     "errors": 1,
+     "gb_written": 3.4253146406263113,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 178,
+      "bytes": 3677903590,
+      "stores": 178,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 67,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 246477.0,
+      "superset_hits": 7,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 684.6861954634078,
+     "e2e_med_s": 8.79182505607605,
+     "makespan_med_s": 15.012559294700623,
+     "errors": 1,
+     "gb_written": 3.425300403498113,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 178,
+      "bytes": 3677888303,
+      "stores": 178,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 66,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 255267.0,
+      "superset_hits": 7,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 683.8691956298426,
+     "e2e_med_s": 8.504122257232666,
+     "makespan_med_s": 14.813172101974487,
+     "errors": 1,
+     "gb_written": 3.4252820517867804,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 178,
+      "bytes": 3677868598,
+      "stores": 178,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 67,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 231174.4,
+      "superset_hits": 7,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 680.7902388019332,
+    "e2e_med_s": 8.62282113234202,
+    "makespan_med_s": 14.715640385945639,
+    "gb_written": 3.4252990319704018,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 41,
+   "reduction_pct": {
+    "db_s": 33.255523821701274,
+    "db_s_paired_min": 32.135210230399636,
+    "db_s_paired_max": 35.031085947392015,
+    "e2e_med_s": 27.14023528496764,
+    "e2e_med_s_paired_min": 24.11347401699574,
+    "e2e_med_s_paired_max": 30.68282208875691,
+    "makespan_med_s": 19.372199647494405,
+    "makespan_med_s_paired_min": 18.383265842590614,
+    "makespan_med_s_paired_max": 20.486632226163348
+   }
+  },
+  "C6": {
+   "repeats": {
+    "1": {
+     "db_s": 495.30806862097234,
+     "e2e_med_s": 8.080884337425232,
+     "makespan_med_s": 12.514601230621338,
+     "errors": 1,
+     "gb_written": 3.135277973487973,
+     "waits": 22,
+     "wait_s": 133.3731,
+     "axr_stats": {
+      "entries_ready": 174,
+      "bytes": 3366479090,
+      "stores": 174,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 87,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 447526.6,
+      "superset_hits": 10,
+      "waits": 22,
+      "wait_hits": 22,
+      "wait_ms": 133373.0
+     }
+    },
+    "2": {
+     "db_s": 508.1926307952963,
+     "e2e_med_s": 7.653217077255249,
+     "makespan_med_s": 12.563069581985474,
+     "errors": 1,
+     "gb_written": 3.1352989077568054,
+     "waits": 22,
+     "wait_s": 139.6167,
+     "axr_stats": {
+      "entries_ready": 174,
+      "bytes": 3366501568,
+      "stores": 174,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 87,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 456845.5,
+      "superset_hits": 10,
+      "waits": 22,
+      "wait_hits": 22,
+      "wait_ms": 139616.9
+     }
+    },
+    "3": {
+     "db_s": 487.52799081383273,
+     "e2e_med_s": 7.9466776847839355,
+     "makespan_med_s": 13.089479446411133,
+     "errors": 1,
+     "gb_written": 3.135295589454472,
+     "waits": 22,
+     "wait_s": 131.6956,
+     "axr_stats": {
+      "entries_ready": 174,
+      "bytes": 3366498005,
+      "stores": 174,
+      "store_aborts": 6,
+      "abort_partial": 6,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 87,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 441380.9,
+      "superset_hits": 10,
+      "waits": 22,
+      "wait_hits": 22,
+      "wait_ms": 131695.6
+     }
+    }
+   },
+   "mean": {
+    "db_s": 497.00956341003376,
+    "e2e_med_s": 7.893593033154805,
+    "makespan_med_s": 12.722383419672648,
+    "gb_written": 3.1352908235664168,
+    "waits": 22,
+    "wait_s": 134.89513333333335
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 42,
+   "reduction_pct": {
+    "db_s": 51.273327561532824,
+    "db_s_paired_min": 50.11396047936838,
+    "db_s_paired_max": 51.88416480715256,
+    "e2e_med_s": 33.30195276871416,
+    "e2e_med_s_paired_min": 30.639447748671643,
+    "e2e_med_s_paired_max": 35.226557871861644,
+    "makespan_med_s": 30.293363831513854,
+    "makespan_med_s_paired_min": 27.880365064130164,
+    "makespan_med_s_paired_max": 32.432086007321374
+   }
+  },
+  "H5_untouched_median_ratio": 1.0042433829520068,
+  "H5_untouched_n": 1233
+ },
+ "N16": {
+  "C0": {
+   "repeats": {
+    "1": {
+     "db_s": 1944.8811383238062,
+     "e2e_med_s": 14.393672108650208,
+     "makespan_med_s": 40.481773853302,
+     "errors": 1,
+     "gb_written": 0.0,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 0,
+      "bytes": 0,
+      "stores": 0,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 0,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 0.0,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 1764.23017688049,
+     "e2e_med_s": 13.069041728973389,
+     "makespan_med_s": 34.428115010261536,
+     "errors": 1,
+     "gb_written": 0.0,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 0,
+      "bytes": 0,
+      "stores": 0,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 0,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 0.0,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 1803.2816705580335,
+     "e2e_med_s": 13.819098353385925,
+     "makespan_med_s": 33.68296575546265,
+     "errors": 1,
+     "gb_written": 0.0,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 0,
+      "bytes": 0,
+      "stores": 0,
+      "store_aborts": 0,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 0,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 0.0,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 1837.4643285874433,
+    "e2e_med_s": 13.76060406366984,
+    "makespan_med_s": 36.197618206342064,
+    "gb_written": 0.0,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 0,
+   "reduction_pct": {
+    "db_s": 0.0,
+    "db_s_paired_min": 0.0,
+    "db_s_paired_max": 0.0,
+    "e2e_med_s": 0.0,
+    "e2e_med_s_paired_min": 0.0,
+    "e2e_med_s_paired_max": 0.0,
+    "makespan_med_s": 0.0,
+    "makespan_med_s_paired_min": 0.0,
+    "makespan_med_s_paired_max": 0.0
+   }
+  },
+  "C1": {
+   "repeats": {
+    "1": {
+     "db_s": 1025.8079572138377,
+     "e2e_med_s": 8.210233807563782,
+     "makespan_med_s": 19.955732583999634,
+     "errors": 1,
+     "gb_written": 0.008311577141284943,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 89,
+      "bytes": 8924789,
+      "stores": 89,
+      "store_aborts": 1,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 130,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 763473.8,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 1044.8592339765746,
+     "e2e_med_s": 8.31482195854187,
+     "makespan_med_s": 20.862261056900024,
+     "errors": 1,
+     "gb_written": 0.008311577141284943,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 89,
+      "bytes": 8924789,
+      "stores": 89,
+      "store_aborts": 1,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 128,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 833710.4,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 1006.7033090980258,
+     "e2e_med_s": 8.207331538200378,
+     "makespan_med_s": 20.63145089149475,
+     "errors": 1,
+     "gb_written": 0.008311577141284943,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 89,
+      "bytes": 8924789,
+      "stores": 89,
+      "store_aborts": 1,
+      "abort_partial": 0,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 129,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 824091.6,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 1025.7901667628128,
+    "e2e_med_s": 8.244129101435343,
+    "makespan_med_s": 20.483148177464802,
+    "gb_written": 0.008311577141284943,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 81,
+   "reduction_pct": {
+    "db_s": 44.173601043379584,
+    "db_s_paired_min": 40.775345095610284,
+    "db_s_paired_max": 47.25600773228079,
+    "e2e_med_s": 40.08890116095164,
+    "e2e_med_s_paired_min": 36.37772278201285,
+    "e2e_med_s_paired_max": 42.95942171261735,
+    "makespan_med_s": 43.41299457687518,
+    "makespan_med_s_paired_min": 38.748116655527056,
+    "makespan_med_s_paired_max": 50.70440179742298
+   }
+  },
+  "C2": {
+   "repeats": {
+    "1": {
+     "db_s": 1289.6785183623433,
+     "e2e_med_s": 10.123237013816833,
+     "makespan_med_s": 27.368118047714233,
+     "errors": 1,
+     "gb_written": 1.3042559679597616,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 76,
+      "bytes": 1400436205,
+      "stores": 76,
+      "store_aborts": 5,
+      "abort_partial": 4,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 84,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 629372.7,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 1268.6406732914038,
+     "e2e_med_s": 10.087113857269287,
+     "makespan_med_s": 28.232237100601196,
+     "errors": 1,
+     "gb_written": 1.3042521411553025,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 76,
+      "bytes": 1400432096,
+      "stores": 76,
+      "store_aborts": 5,
+      "abort_partial": 4,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 84,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 634363.5,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 1260.7785822178703,
+     "e2e_med_s": 10.051501393318176,
+     "makespan_med_s": 27.40552520751953,
+     "errors": 1,
+     "gb_written": 1.3042525677010417,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 76,
+      "bytes": 1400432554,
+      "stores": 76,
+      "store_aborts": 5,
+      "abort_partial": 4,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 84,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 631332.7,
+      "superset_hits": 0,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 1273.0325912905391,
+    "e2e_med_s": 10.087284088134766,
+    "makespan_med_s": 27.66862678527832,
+    "gb_written": 1.3042535589387019,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 81,
+   "reduction_pct": {
+    "db_s": 30.71796978670127,
+    "db_s_paired_min": 28.09097758804846,
+    "db_s_paired_max": 33.68856877938302,
+    "e2e_med_s": 26.69446747060484,
+    "e2e_med_s_paired_min": 22.81672928699372,
+    "e2e_med_s_paired_max": 29.668836851347734,
+    "makespan_med_s": 23.562300073018083,
+    "makespan_med_s_paired_min": 17.99656445847708,
+    "makespan_med_s_paired_max": 32.39397525688741
+   }
+  },
+  "C3": {
+   "repeats": {
+    "1": {
+     "db_s": 1264.5894771460444,
+     "e2e_med_s": 10.055199384689331,
+     "makespan_med_s": 28.278741478919983,
+     "errors": 1,
+     "gb_written": 1.2753871018067002,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 67,
+      "bytes": 1369438062,
+      "stores": 67,
+      "store_aborts": 5,
+      "abort_partial": 4,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 87,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 734220.6,
+      "superset_hits": 19,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 1272.758215436479,
+     "e2e_med_s": 10.173758506774902,
+     "makespan_med_s": 28.03426992893219,
+     "errors": 1,
+     "gb_written": 1.2753853350877762,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 67,
+      "bytes": 1369436599,
+      "stores": 67,
+      "store_aborts": 5,
+      "abort_partial": 4,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 87,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 697179.5,
+      "superset_hits": 19,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 1256.276738384273,
+     "e2e_med_s": 10.087252259254456,
+     "makespan_med_s": 28.080318450927734,
+     "errors": 1,
+     "gb_written": 1.2753850324079394,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 67,
+      "bytes": 1369436274,
+      "stores": 67,
+      "store_aborts": 5,
+      "abort_partial": 4,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 87,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 671701.7,
+      "superset_hits": 19,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 1264.5414769889321,
+    "e2e_med_s": 10.105403383572897,
+    "makespan_med_s": 28.131109952926636,
+    "gb_written": 1.2753858231008053,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 81,
+   "reduction_pct": {
+    "db_s": 31.180080216248196,
+    "db_s_paired_min": 27.857587285635887,
+    "db_s_paired_max": 34.978572611592625,
+    "e2e_med_s": 26.56279232499137,
+    "e2e_med_s_paired_min": 22.15375298542198,
+    "e2e_med_s_paired_max": 30.14152810493419,
+    "makespan_med_s": 22.28463819755445,
+    "makespan_med_s_paired_min": 16.633473860971648,
+    "makespan_med_s_paired_max": 30.144510017281878
+   }
+  },
+  "C4": {
+   "repeats": {
+    "1": {
+     "db_s": 981.1717084972188,
+     "e2e_med_s": 7.7119739055633545,
+     "makespan_med_s": 20.64333462715149,
+     "errors": 1,
+     "gb_written": 13.614189103245735,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 208,
+      "bytes": 14618126095,
+      "stores": 208,
+      "store_aborts": 11,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 164,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 1030269.2,
+      "superset_hits": 27,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 948.7261519960593,
+     "e2e_med_s": 7.7016438245773315,
+     "makespan_med_s": 20.582590699195862,
+     "errors": 1,
+     "gb_written": 13.614189746789634,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 208,
+      "bytes": 14618126786,
+      "stores": 208,
+      "store_aborts": 11,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 164,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 995509.7,
+      "superset_hits": 27,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 968.3426441317424,
+     "e2e_med_s": 7.62436306476593,
+     "makespan_med_s": 20.617608666419983,
+     "errors": 1,
+     "gb_written": 13.614188048057258,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 208,
+      "bytes": 14618124962,
+      "stores": 208,
+      "store_aborts": 11,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 164,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 992800.8,
+      "superset_hits": 28,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 966.0801682083402,
+    "e2e_med_s": 7.679326931635539,
+    "makespan_med_s": 20.614511330922443,
+    "gb_written": 13.614188966030875,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 81,
+   "reduction_pct": {
+    "db_s": 47.423187858508385,
+    "db_s_paired_min": 46.22435527808532,
+    "db_s_paired_max": 49.551070799995486,
+    "e2e_med_s": 44.19338790576665,
+    "e2e_med_s_paired_min": 41.06955977114078,
+    "e2e_med_s_paired_max": 46.42108110182205,
+    "makespan_med_s": 43.05008905997399,
+    "makespan_med_s_paired_min": 38.78921227987101,
+    "makespan_med_s_paired_max": 49.00585458048632
+   }
+  },
+  "C5": {
+   "repeats": {
+    "1": {
+     "db_s": 952.5091836056672,
+     "e2e_med_s": 7.674265265464783,
+     "makespan_med_s": 20.679750323295593,
+     "errors": 1,
+     "gb_written": 5.551367367617786,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 207,
+      "bytes": 5960737178,
+      "stores": 207,
+      "store_aborts": 10,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 151,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 958853.0,
+      "superset_hits": 22,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "2": {
+     "db_s": 932.977181061171,
+     "e2e_med_s": 7.616801023483276,
+     "makespan_med_s": 21.612720489501953,
+     "errors": 1,
+     "gb_written": 5.5513673815876245,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 207,
+      "bytes": 5960737193,
+      "stores": 207,
+      "store_aborts": 10,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 151,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 918681.2,
+      "superset_hits": 23,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    },
+    "3": {
+     "db_s": 931.7724501395132,
+     "e2e_med_s": 7.695987224578857,
+     "makespan_med_s": 20.665491938591003,
+     "errors": 1,
+     "gb_written": 5.551367015577853,
+     "waits": 0,
+     "wait_s": 0.0,
+     "axr_stats": {
+      "entries_ready": 207,
+      "bytes": 5960736800,
+      "stores": 207,
+      "store_aborts": 10,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 151,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 918014.9,
+      "superset_hits": 23,
+      "waits": 0,
+      "wait_hits": 0,
+      "wait_ms": 0.0
+     }
+    }
+   },
+   "mean": {
+    "db_s": 939.0862716021171,
+    "e2e_med_s": 7.662351171175639,
+    "makespan_med_s": 20.985987583796184,
+    "gb_written": 5.551367254927754,
+    "waits": 0,
+    "wait_s": 0.0
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 81,
+   "reduction_pct": {
+    "db_s": 48.892271975475964,
+    "db_s_paired_min": 47.117037601586645,
+    "db_s_paired_max": 51.02481252779354,
+    "e2e_med_s": 44.316752842228404,
+    "e2e_med_s_paired_min": 41.718748922522586,
+    "e2e_med_s_paired_max": 46.68306178203993,
+    "makespan_med_s": 42.02384404364125,
+    "makespan_med_s_paired_min": 37.22363108447809,
+    "makespan_med_s_paired_max": 48.91589879871632
+   }
+  },
+  "C6": {
+   "repeats": {
+    "1": {
+     "db_s": 875.3302003929857,
+     "e2e_med_s": 7.478862285614014,
+     "makespan_med_s": 20.360148906707764,
+     "errors": 1,
+     "gb_written": 5.54659784398973,
+     "waits": 9,
+     "wait_s": 38.9148,
+     "axr_stats": {
+      "entries_ready": 203,
+      "bytes": 5955615941,
+      "stores": 203,
+      "store_aborts": 10,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 160,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 938489.4,
+      "superset_hits": 23,
+      "waits": 9,
+      "wait_hits": 9,
+      "wait_ms": 38914.9
+     }
+    },
+    "2": {
+     "db_s": 865.4008356123231,
+     "e2e_med_s": 7.449774980545044,
+     "makespan_med_s": 20.152010440826416,
+     "errors": 1,
+     "gb_written": 5.546597521752119,
+     "waits": 9,
+     "wait_s": 38.4233,
+     "axr_stats": {
+      "entries_ready": 203,
+      "bytes": 5955615595,
+      "stores": 203,
+      "store_aborts": 10,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 160,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 941558.8,
+      "superset_hits": 23,
+      "waits": 9,
+      "wait_hits": 9,
+      "wait_ms": 38423.3
+     }
+    },
+    "3": {
+     "db_s": 858.3205604427494,
+     "e2e_med_s": 7.477970719337463,
+     "makespan_med_s": 21.0231511592865,
+     "errors": 1,
+     "gb_written": 5.546597958542407,
+     "waits": 9,
+     "wait_s": 40.540099999999995,
+     "axr_stats": {
+      "entries_ready": 203,
+      "bytes": 5955616064,
+      "stores": 203,
+      "store_aborts": 10,
+      "abort_partial": 3,
+      "abort_rescan": 0,
+      "abort_budget": 0,
+      "rejected": 0,
+      "hits": 160,
+      "fallbacks": 0,
+      "evictions": 0,
+      "saved_build_ms": 953261.0,
+      "superset_hits": 23,
+      "waits": 9,
+      "wait_hits": 9,
+      "wait_ms": 40540.3
+     }
+    }
+   },
+   "mean": {
+    "db_s": 866.3505321493527,
+    "e2e_med_s": 7.46886932849884,
+    "makespan_med_s": 20.511770168940227,
+    "gb_written": 5.546597774761419,
+    "waits": 9,
+    "wait_s": 39.29273333333333
+   },
+   "mismatches": [],
+   "limit_diffs_vs_union_C0": 81,
+   "reduction_pct": {
+    "db_s": 52.85075641085438,
+    "db_s_paired_min": 50.94739637984631,
+    "db_s_paired_max": 54.99312615333458,
+    "e2e_med_s": 45.72280915909912,
+    "e2e_med_s_paired_min": 42.99677715444676,
+    "e2e_med_s_paired_max": 48.04062348259678,
+    "makespan_med_s": 43.333923099541316,
+    "makespan_med_s_paired_min": 37.58521351144088,
+    "makespan_med_s_paired_max": 49.70539339385437
+   }
+  },
+  "H5_untouched_median_ratio": 0.9985199052068627,
+  "H5_untouched_n": 2082
+ },
+ "excluded_runs": [],
+ "hypotheses": {
+  "H1": {
+   "value": 51.273327561532824,
+   "mismatches_all_configs": 0,
+   "pass": true,
+   "stop_or_report": false
+  },
+  "H2": {
+   "value": 16.126800775508585,
+   "pass": true
+  },
+  "H3": {
+   "value": {
+    "N4": 18.01780373983155,
+    "N16": 3.9584844353784163
+   },
+   "pass": true
+  },
+  "H4": {
+   "value": 30.293363831513854,
+   "pass": true
+  },
+  "H5": {
+   "value": 1.0042433829520068,
+   "pass": true
+  },
+  "H6": {
+   "value": 21.150981875715114,
+   "pass": true
+  },
+  "admission_C5_minus_C4": {
+   "N4": 1.349955686133768,
+   "N16": 1.4690841169675792
+  }
+ }
+}

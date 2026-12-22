@@ -1,0 +1,44 @@
+events: P=75 H=55 (same-task hits 1/55); off_total=675.5s; c_write=1.52s/GB c_read=0.99s/GB
+hits by producer/consumer: {'same attempt': 1, 'same question, other attempt': 37, 'other question': 17, 'untagged': 0}
+measured saving of this run: 239.2s (35.4% of off)
+policy                          budget           evict    net_s   % off   gain_s  write_s  hits  stored
+admit-all                          4GB             lru    259.7   38.5%    272.5     12.7    48      75
+admit-all                          4GB benefit-density    259.7   38.5%    272.5     12.7    48      75
+admit-all                         24GB             lru    219.4   32.5%    242.2     22.8    55      75
+admit-all                         24GB benefit-density    219.4   32.5%    242.2     22.8    55      75
+est<=64MB                          4GB             lru    274.8   40.7%    274.9      0.1    44      60
+est<=64MB                          4GB benefit-density    274.8   40.7%    274.9      0.1    44      60
+est<=64MB                         24GB             lru    274.8   40.7%    274.9      0.1    44      60
+est<=64MB                         24GB benefit-density    274.8   40.7%    274.9      0.1    44      60
+est<=256MB                         4GB             lru    272.9   40.4%    275.7      2.8    45      71
+est<=256MB                         4GB benefit-density    272.9   40.4%    275.7      2.8    45      71
+est<=256MB                        24GB             lru    272.9   40.4%    275.7      2.8    45      71
+est<=256MB                        24GB benefit-density    272.9   40.4%    275.7      2.8    45      71
+density>=1e-3                      4GB             lru    272.0   40.3%    275.7      3.6    45      72
+density>=1e-3                      4GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+density>=1e-3                     24GB             lru    272.0   40.3%    275.7      3.6    45      72
+density>=1e-3                     24GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+density>=1e-2                      4GB             lru    272.3   40.3%    274.9      2.6    44      64
+density>=1e-2                      4GB benefit-density    272.3   40.3%    274.9      2.6    44      64
+density>=1e-2                     24GB             lru    272.3   40.3%    274.9      2.6    44      64
+density>=1e-2                     24GB benefit-density    272.3   40.3%    274.9      2.6    44      64
+est<=256MB & density>=1e-3         4GB             lru    272.9   40.4%    275.7      2.8    45      71
+est<=256MB & density>=1e-3         4GB benefit-density    272.9   40.4%    275.7      2.8    45      71
+est<=256MB & density>=1e-3        24GB             lru    272.9   40.4%    275.7      2.8    45      71
+est<=256MB & density>=1e-3        24GB benefit-density    272.9   40.4%    275.7      2.8    45      71
+oracle(hit later)                  4GB             lru    268.3   39.7%    271.4      3.1    49      18
+oracle(hit later)                  4GB benefit-density    268.3   39.7%    271.4      3.1    49      18
+oracle(hit later)                 24GB             lru    226.0   33.5%    242.2     16.3    55      19
+oracle(hit later)                 24GB benefit-density    226.0   33.5%    242.2     16.3    55      19
+cost(density>=1e-3, keep>=1x read)     4GB             lru    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=1x read)     4GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=1x read)    24GB             lru    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=1x read)    24GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=2x read)     4GB             lru    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=2x read)     4GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=2x read)    24GB             lru    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=2x read)    24GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=4x read)     4GB             lru    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=4x read)     4GB benefit-density    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=4x read)    24GB             lru    272.0   40.3%    275.7      3.6    45      72
+cost(density>=1e-3, keep>=4x read)    24GB benefit-density    272.0   40.3%    275.7      3.6    45      72

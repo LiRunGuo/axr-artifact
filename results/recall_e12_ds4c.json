@@ -1,0 +1,2106 @@
+{
+ "canonical_only_identifiers": {
+  "DS4c": {
+   "2": [
+    "fri_sales",
+    "fri_sales1",
+    "fri_sales2",
+    "mon_sales",
+    "mon_sales1",
+    "mon_sales2",
+    "sales_price",
+    "sat_sales",
+    "sat_sales1",
+    "sat_sales2",
+    "sold_date_sk",
+    "sq1",
+    "sun_sales",
+    "sun_sales1",
+    "sun_sales2",
+    "thu_sales",
+    "thu_sales1",
+    "thu_sales2",
+    "tue_sales",
+    "tue_sales1",
+    "tue_sales2",
+    "wed_sales",
+    "wed_sales1",
+    "wed_sales2",
+    "wscs",
+    "wswscs"
+   ],
+   "5": [
+    "concat",
+    "csr",
+    "date_sk",
+    "net_loss",
+    "page_sk",
+    "profit_loss",
+    "return_amt",
+    "returns_",
+    "rollup",
+    "sales_price",
+    "salesreturns",
+    "ssr",
+    "store_sk",
+    "wsr",
+    "wsr_web_site_sk"
+   ],
+   "9": [
+    "bucket1",
+    "bucket2",
+    "bucket3",
+    "bucket4",
+    "bucket5"
+   ],
+   "18": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4",
+    "agg5",
+    "agg6",
+    "agg7",
+    "cd1",
+    "cd2",
+    "rollup"
+   ],
+   "19": [
+    "brand_id",
+    "ext_price"
+   ],
+   "20": [
+    "itemrevenue",
+    "revenueratio"
+   ],
+   "26": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4"
+   ],
+   "27": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4",
+    "foo",
+    "g_state",
+    "results"
+   ],
+   "34": [
+    "cnt"
+   ],
+   "35": [
+    "avg1",
+    "avg2",
+    "cnt1",
+    "cnt2",
+    "cnt3",
+    "max1",
+    "max2",
+    "min1",
+    "min2"
+   ],
+   "39": [
+    "cov",
+    "cov1",
+    "dmoy1",
+    "foo",
+    "inv",
+    "inv1",
+    "inv2",
+    "isk1",
+    "mean",
+    "mean1",
+    "stddev_samp",
+    "stdev",
+    "wsk1"
+   ],
+   "45": [],
+   "49": [
+    "currency_rank",
+    "currency_ratio",
+    "in_cat",
+    "in_store",
+    "in_web",
+    "return_rank",
+    "return_ratio",
+    "sq1",
+    "sts"
+   ],
+   "52": [
+    "brand_id",
+    "ext_price"
+   ],
+   "56": [
+    "tmp1",
+    "total_sales"
+   ],
+   "58": [
+    "item_id"
+   ],
+   "60": [
+    "tmp1",
+    "total_sales"
+   ],
+   "66": [
+    "apr_net",
+    "apr_sales",
+    "apr_sales_per_sq_foot",
+    "aug_net",
+    "aug_sales",
+    "aug_sales_per_sq_foot",
+    "dec_net",
+    "dec_sales",
+    "dec_sales_per_sq_foot",
+    "feb_net",
+    "feb_sales",
+    "feb_sales_per_sq_foot",
+    "jan_net",
+    "jan_sales",
+    "jan_sales_per_sq_foot",
+    "jul_net",
+    "jul_sales",
+    "jul_sales_per_sq_foot",
+    "jun_net",
+    "jun_sales",
+    "jun_sales_per_sq_foot",
+    "mar_net",
+    "mar_sales",
+    "mar_sales_per_sq_foot",
+    "may_net",
+    "may_sales",
+    "may_sales_per_sq_foot",
+    "nov_net",
+    "nov_sales",
+    "nov_sales_per_sq_foot",
+    "oct_net",
+    "oct_sales",
+    "oct_sales_per_sq_foot",
+    "sep_net",
+    "sep_sales",
+    "sep_sales_per_sq_foot",
+    "ship_carriers",
+    "year_"
+   ],
+   "68": [
+    "bought_city",
+    "current_addr",
+    "extended_price",
+    "extended_tax",
+    "list_price"
+   ],
+   "69": [
+    "cnt1",
+    "cnt2",
+    "cnt3"
+   ],
+   "71": [
+    "brand_id",
+    "ext_price",
+    "sold_date_sk",
+    "sold_item_sk",
+    "time_sk",
+    "tmp"
+   ],
+   "72": [
+    "no_promo",
+    "promo",
+    "total_cnt"
+   ],
+   "75": [
+    "all_sales",
+    "curr_yr",
+    "curr_yr_cnt",
+    "prev_year",
+    "prev_yr",
+    "prev_yr_cnt",
+    "sales_amt",
+    "sales_amt_diff",
+    "sales_cnt",
+    "sales_cnt_diff",
+    "sales_detail",
+    "year_"
+   ],
+   "77": [
+    "profit_loss",
+    "returns_",
+    "rollup"
+   ],
+   "82": [],
+   "83": [
+    "item_id"
+   ],
+   "86": [
+    "grouping",
+    "lochierarchy",
+    "rank_within_parent",
+    "rollup",
+    "total_sum"
+   ],
+   "90": [
+    "am_pm_ratio",
+    "amc",
+    "at_",
+    "pmc"
+   ],
+   "91": [
+    "call_center_name",
+    "returns_loss"
+   ],
+   "94": [
+    "cost",
+    "profit",
+    "wr1",
+    "ws1",
+    "ws2"
+   ]
+  },
+  "DS4cR2": {
+   "2": [
+    "fri_sales",
+    "fri_sales1",
+    "fri_sales2",
+    "mon_sales",
+    "mon_sales1",
+    "mon_sales2",
+    "sales_price",
+    "sat_sales",
+    "sat_sales1",
+    "sat_sales2",
+    "sold_date_sk",
+    "sq1",
+    "sun_sales",
+    "sun_sales1",
+    "sun_sales2",
+    "thu_sales",
+    "thu_sales1",
+    "thu_sales2",
+    "tue_sales",
+    "tue_sales1",
+    "tue_sales2",
+    "wed_sales",
+    "wed_sales1",
+    "wed_sales2",
+    "wscs",
+    "wswscs"
+   ],
+   "5": [
+    "concat",
+    "csr",
+    "date_sk",
+    "net_loss",
+    "page_sk",
+    "profit_loss",
+    "return_amt",
+    "returns_",
+    "rollup",
+    "sales_price",
+    "salesreturns",
+    "ssr",
+    "store_sk",
+    "wsr",
+    "wsr_web_site_sk"
+   ],
+   "9": [
+    "bucket1",
+    "bucket2",
+    "bucket3",
+    "bucket4",
+    "bucket5"
+   ],
+   "18": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4",
+    "agg5",
+    "agg6",
+    "agg7",
+    "cd1",
+    "cd2",
+    "rollup"
+   ],
+   "19": [
+    "brand_id",
+    "ext_price"
+   ],
+   "20": [
+    "itemrevenue",
+    "revenueratio"
+   ],
+   "26": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4"
+   ],
+   "27": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4",
+    "foo",
+    "g_state",
+    "results"
+   ],
+   "34": [
+    "cnt"
+   ],
+   "35": [
+    "avg1",
+    "avg2",
+    "cnt1",
+    "cnt2",
+    "cnt3",
+    "max1",
+    "max2",
+    "min1",
+    "min2"
+   ],
+   "39": [
+    "cov",
+    "cov1",
+    "dmoy1",
+    "foo",
+    "inv",
+    "inv1",
+    "inv2",
+    "isk1",
+    "mean",
+    "mean1",
+    "stddev_samp",
+    "stdev",
+    "wsk1"
+   ],
+   "45": [],
+   "49": [
+    "currency_rank",
+    "currency_ratio",
+    "in_cat",
+    "in_store",
+    "in_web",
+    "return_rank",
+    "return_ratio",
+    "sq1",
+    "sts"
+   ],
+   "52": [
+    "brand_id",
+    "ext_price"
+   ],
+   "56": [
+    "tmp1",
+    "total_sales"
+   ],
+   "58": [
+    "item_id"
+   ],
+   "60": [
+    "tmp1",
+    "total_sales"
+   ],
+   "66": [
+    "apr_net",
+    "apr_sales",
+    "apr_sales_per_sq_foot",
+    "aug_net",
+    "aug_sales",
+    "aug_sales_per_sq_foot",
+    "dec_net",
+    "dec_sales",
+    "dec_sales_per_sq_foot",
+    "feb_net",
+    "feb_sales",
+    "feb_sales_per_sq_foot",
+    "jan_net",
+    "jan_sales",
+    "jan_sales_per_sq_foot",
+    "jul_net",
+    "jul_sales",
+    "jul_sales_per_sq_foot",
+    "jun_net",
+    "jun_sales",
+    "jun_sales_per_sq_foot",
+    "mar_net",
+    "mar_sales",
+    "mar_sales_per_sq_foot",
+    "may_net",
+    "may_sales",
+    "may_sales_per_sq_foot",
+    "nov_net",
+    "nov_sales",
+    "nov_sales_per_sq_foot",
+    "oct_net",
+    "oct_sales",
+    "oct_sales_per_sq_foot",
+    "sep_net",
+    "sep_sales",
+    "sep_sales_per_sq_foot",
+    "ship_carriers",
+    "year_"
+   ],
+   "68": [
+    "bought_city",
+    "current_addr",
+    "extended_price",
+    "extended_tax",
+    "list_price"
+   ],
+   "69": [
+    "cnt1",
+    "cnt2",
+    "cnt3"
+   ],
+   "71": [
+    "brand_id",
+    "ext_price",
+    "sold_date_sk",
+    "sold_item_sk",
+    "time_sk",
+    "tmp"
+   ],
+   "72": [
+    "no_promo",
+    "promo",
+    "total_cnt"
+   ],
+   "75": [
+    "all_sales",
+    "curr_yr",
+    "curr_yr_cnt",
+    "prev_year",
+    "prev_yr",
+    "prev_yr_cnt",
+    "sales_amt",
+    "sales_amt_diff",
+    "sales_cnt",
+    "sales_cnt_diff",
+    "sales_detail",
+    "year_"
+   ],
+   "77": [
+    "profit_loss",
+    "returns_",
+    "rollup"
+   ],
+   "82": [],
+   "83": [
+    "item_id"
+   ],
+   "86": [
+    "grouping",
+    "lochierarchy",
+    "rank_within_parent",
+    "rollup",
+    "total_sum"
+   ],
+   "90": [
+    "am_pm_ratio",
+    "amc",
+    "at_",
+    "pmc"
+   ],
+   "91": [
+    "call_center_name",
+    "returns_loss"
+   ],
+   "94": [
+    "cost",
+    "profit",
+    "wr1",
+    "ws1",
+    "ws2"
+   ]
+  },
+  "DS4cPro": {
+   "2": [
+    "fri_sales",
+    "fri_sales1",
+    "fri_sales2",
+    "mon_sales",
+    "mon_sales1",
+    "mon_sales2",
+    "sales_price",
+    "sat_sales",
+    "sat_sales1",
+    "sat_sales2",
+    "sold_date_sk",
+    "sq1",
+    "sun_sales",
+    "sun_sales1",
+    "sun_sales2",
+    "thu_sales",
+    "thu_sales1",
+    "thu_sales2",
+    "tue_sales",
+    "tue_sales1",
+    "tue_sales2",
+    "wed_sales",
+    "wed_sales1",
+    "wed_sales2",
+    "wscs",
+    "wswscs"
+   ],
+   "5": [
+    "concat",
+    "csr",
+    "date_sk",
+    "net_loss",
+    "page_sk",
+    "profit_loss",
+    "return_amt",
+    "returns_",
+    "rollup",
+    "sales_price",
+    "salesreturns",
+    "ssr",
+    "store_sk",
+    "wsr",
+    "wsr_web_site_sk"
+   ],
+   "9": [
+    "bucket1",
+    "bucket2",
+    "bucket3",
+    "bucket4",
+    "bucket5"
+   ],
+   "18": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4",
+    "agg5",
+    "agg6",
+    "agg7",
+    "cd1",
+    "cd2",
+    "rollup"
+   ],
+   "19": [
+    "brand_id",
+    "ext_price"
+   ],
+   "20": [
+    "itemrevenue",
+    "revenueratio"
+   ],
+   "26": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4"
+   ],
+   "27": [
+    "agg1",
+    "agg2",
+    "agg3",
+    "agg4",
+    "foo",
+    "g_state",
+    "results"
+   ],
+   "34": [
+    "cnt"
+   ],
+   "35": [
+    "avg1",
+    "avg2",
+    "cnt1",
+    "cnt2",
+    "cnt3",
+    "max1",
+    "max2",
+    "min1",
+    "min2"
+   ],
+   "39": [
+    "cov",
+    "cov1",
+    "dmoy1",
+    "foo",
+    "inv",
+    "inv1",
+    "inv2",
+    "isk1",
+    "mean",
+    "mean1",
+    "stddev_samp",
+    "stdev",
+    "wsk1"
+   ],
+   "45": [],
+   "49": [
+    "currency_rank",
+    "currency_ratio",
+    "in_cat",
+    "in_store",
+    "in_web",
+    "return_rank",
+    "return_ratio",
+    "sq1",
+    "sts"
+   ],
+   "52": [
+    "brand_id",
+    "ext_price"
+   ],
+   "56": [
+    "tmp1",
+    "total_sales"
+   ],
+   "58": [
+    "item_id"
+   ],
+   "60": [
+    "tmp1",
+    "total_sales"
+   ],
+   "66": [
+    "apr_net",
+    "apr_sales",
+    "apr_sales_per_sq_foot",
+    "aug_net",
+    "aug_sales",
+    "aug_sales_per_sq_foot",
+    "dec_net",
+    "dec_sales",
+    "dec_sales_per_sq_foot",
+    "feb_net",
+    "feb_sales",
+    "feb_sales_per_sq_foot",
+    "jan_net",
+    "jan_sales",
+    "jan_sales_per_sq_foot",
+    "jul_net",
+    "jul_sales",
+    "jul_sales_per_sq_foot",
+    "jun_net",
+    "jun_sales",
+    "jun_sales_per_sq_foot",
+    "mar_net",
+    "mar_sales",
+    "mar_sales_per_sq_foot",
+    "may_net",
+    "may_sales",
+    "may_sales_per_sq_foot",
+    "nov_net",
+    "nov_sales",
+    "nov_sales_per_sq_foot",
+    "oct_net",
+    "oct_sales",
+    "oct_sales_per_sq_foot",
+    "sep_net",
+    "sep_sales",
+    "sep_sales_per_sq_foot",
+    "ship_carriers",
+    "year_"
+   ],
+   "68": [
+    "bought_city",
+    "current_addr",
+    "extended_price",
+    "extended_tax",
+    "list_price"
+   ],
+   "69": [
+    "cnt1",
+    "cnt2",
+    "cnt3"
+   ],
+   "71": [
+    "brand_id",
+    "ext_price",
+    "sold_date_sk",
+    "sold_item_sk",
+    "time_sk",
+    "tmp"
+   ],
+   "72": [
+    "no_promo",
+    "promo",
+    "total_cnt"
+   ],
+   "75": [
+    "all_sales",
+    "curr_yr",
+    "curr_yr_cnt",
+    "prev_year",
+    "prev_yr",
+    "prev_yr_cnt",
+    "sales_amt",
+    "sales_amt_diff",
+    "sales_cnt",
+    "sales_cnt_diff",
+    "sales_detail",
+    "year_"
+   ],
+   "77": [
+    "profit_loss",
+    "returns_",
+    "rollup"
+   ],
+   "82": [],
+   "83": [
+    "item_id"
+   ],
+   "86": [
+    "grouping",
+    "lochierarchy",
+    "rank_within_parent",
+    "rollup",
+    "total_sum"
+   ],
+   "90": [
+    "am_pm_ratio",
+    "amc",
+    "at_",
+    "pmc"
+   ],
+   "91": [
+    "call_center_name",
+    "returns_loss"
+   ],
+   "94": [
+    "cost",
+    "profit",
+    "wr1",
+    "ws1",
+    "ws2"
+   ]
+  }
+ },
+ "DS4c": {
+  "questions": [
+   2,
+   5,
+   9,
+   18,
+   19,
+   20,
+   26,
+   27,
+   34,
+   35,
+   39,
+   45,
+   49,
+   52,
+   56,
+   58,
+   60,
+   66,
+   68,
+   69,
+   71,
+   72,
+   75,
+   77,
+   82,
+   83,
+   86,
+   90,
+   91,
+   94
+  ],
+  "attempts": 120,
+  "final_queries": 94,
+  "R1_final": {
+   "n": 94,
+   "with_canonical_only": 27,
+   "control_plan": 38,
+   "control_adjusted": 38,
+   "mean_fraction_of_canonical_only": 0.13635957066189625,
+   "with_canonical_only_pct": 28.72340425531915,
+   "control_plan_pct": 40.42553191489362,
+   "control_adjusted_pct": 40.42553191489362
+  },
+  "R1_statements": {
+   "n": 2188,
+   "with_canonical_only": 64,
+   "control_plan": 58,
+   "control_adjusted": 53,
+   "mean_fraction_of_canonical_only": 0.010256270687121084,
+   "with_canonical_only_pct": 2.9250457038391224,
+   "control_plan_pct": 2.6508226691042047,
+   "control_adjusted_pct": 2.422303473491773
+  },
+  "R2": {
+   "median_sim_to_reference": 0.2788284080807534,
+   "share_ge_0.9_pct": 0.0,
+   "median_sibling_pairwise_sim": 0.6634883579917535,
+   "n_sibling_pairs": 122
+  },
+  "indicated": {
+   "a": false,
+   "b": false
+  },
+  "per_question": {
+   "2": {
+    "canonical_only": [
+     "fri_sales",
+     "fri_sales1",
+     "fri_sales2",
+     "mon_sales",
+     "mon_sales1",
+     "mon_sales2",
+     "sales_price",
+     "sat_sales",
+     "sat_sales1",
+     "sat_sales2",
+     "sold_date_sk",
+     "sq1",
+     "sun_sales",
+     "sun_sales1",
+     "sun_sales2",
+     "thu_sales",
+     "thu_sales1",
+     "thu_sales2",
+     "tue_sales",
+     "tue_sales1",
+     "tue_sales2",
+     "wed_sales",
+     "wed_sales1",
+     "wed_sales2",
+     "wscs",
+     "wswscs"
+    ],
+    "used_in_finals": []
+   },
+   "5": {
+    "canonical_only": [
+     "concat",
+     "csr",
+     "date_sk",
+     "net_loss",
+     "page_sk",
+     "profit_loss",
+     "return_amt",
+     "returns_",
+     "rollup",
+     "sales_price",
+     "salesreturns",
+     "ssr",
+     "store_sk",
+     "wsr",
+     "wsr_web_site_sk"
+    ],
+    "used_in_finals": [
+     "page_sk"
+    ]
+   },
+   "9": {
+    "canonical_only": [
+     "bucket1",
+     "bucket2",
+     "bucket3",
+     "bucket4",
+     "bucket5"
+    ],
+    "used_in_finals": []
+   },
+   "18": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4",
+     "agg5",
+     "agg6",
+     "agg7",
+     "cd1",
+     "cd2",
+     "rollup"
+    ],
+    "used_in_finals": [
+     "rollup"
+    ]
+   },
+   "19": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price"
+    ],
+    "used_in_finals": [
+     "brand_id"
+    ]
+   },
+   "20": {
+    "canonical_only": [
+     "itemrevenue",
+     "revenueratio"
+    ],
+    "used_in_finals": []
+   },
+   "26": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4"
+    ],
+    "used_in_finals": []
+   },
+   "27": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4",
+     "foo",
+     "g_state",
+     "results"
+    ],
+    "used_in_finals": []
+   },
+   "34": {
+    "canonical_only": [
+     "cnt"
+    ],
+    "used_in_finals": [
+     "cnt"
+    ]
+   },
+   "35": {
+    "canonical_only": [
+     "avg1",
+     "avg2",
+     "cnt1",
+     "cnt2",
+     "cnt3",
+     "max1",
+     "max2",
+     "min1",
+     "min2"
+    ],
+    "used_in_finals": []
+   },
+   "39": {
+    "canonical_only": [
+     "cov",
+     "cov1",
+     "dmoy1",
+     "foo",
+     "inv",
+     "inv1",
+     "inv2",
+     "isk1",
+     "mean",
+     "mean1",
+     "stddev_samp",
+     "stdev",
+     "wsk1"
+    ],
+    "used_in_finals": [
+     "inv"
+    ]
+   },
+   "45": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "49": {
+    "canonical_only": [
+     "currency_rank",
+     "currency_ratio",
+     "in_cat",
+     "in_store",
+     "in_web",
+     "return_rank",
+     "return_ratio",
+     "sq1",
+     "sts"
+    ],
+    "used_in_finals": [
+     "currency_rank",
+     "return_rank",
+     "return_ratio"
+    ]
+   },
+   "52": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price"
+    ],
+    "used_in_finals": [
+     "brand_id"
+    ]
+   },
+   "56": {
+    "canonical_only": [
+     "tmp1",
+     "total_sales"
+    ],
+    "used_in_finals": [
+     "total_sales"
+    ]
+   },
+   "58": {
+    "canonical_only": [
+     "item_id"
+    ],
+    "used_in_finals": []
+   },
+   "60": {
+    "canonical_only": [
+     "tmp1",
+     "total_sales"
+    ],
+    "used_in_finals": [
+     "total_sales"
+    ]
+   },
+   "66": {
+    "canonical_only": [
+     "apr_net",
+     "apr_sales",
+     "apr_sales_per_sq_foot",
+     "aug_net",
+     "aug_sales",
+     "aug_sales_per_sq_foot",
+     "dec_net",
+     "dec_sales",
+     "dec_sales_per_sq_foot",
+     "feb_net",
+     "feb_sales",
+     "feb_sales_per_sq_foot",
+     "jan_net",
+     "jan_sales",
+     "jan_sales_per_sq_foot",
+     "jul_net",
+     "jul_sales",
+     "jul_sales_per_sq_foot",
+     "jun_net",
+     "jun_sales",
+     "jun_sales_per_sq_foot",
+     "mar_net",
+     "mar_sales",
+     "mar_sales_per_sq_foot",
+     "may_net",
+     "may_sales",
+     "may_sales_per_sq_foot",
+     "nov_net",
+     "nov_sales",
+     "nov_sales_per_sq_foot",
+     "oct_net",
+     "oct_sales",
+     "oct_sales_per_sq_foot",
+     "sep_net",
+     "sep_sales",
+     "sep_sales_per_sq_foot",
+     "ship_carriers",
+     "year_"
+    ],
+    "used_in_finals": []
+   },
+   "68": {
+    "canonical_only": [
+     "bought_city",
+     "current_addr",
+     "extended_price",
+     "extended_tax",
+     "list_price"
+    ],
+    "used_in_finals": []
+   },
+   "69": {
+    "canonical_only": [
+     "cnt1",
+     "cnt2",
+     "cnt3"
+    ],
+    "used_in_finals": []
+   },
+   "71": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price",
+     "sold_date_sk",
+     "sold_item_sk",
+     "time_sk",
+     "tmp"
+    ],
+    "used_in_finals": [
+     "ext_price"
+    ]
+   },
+   "72": {
+    "canonical_only": [
+     "no_promo",
+     "promo",
+     "total_cnt"
+    ],
+    "used_in_finals": [
+     "total_cnt"
+    ]
+   },
+   "75": {
+    "canonical_only": [
+     "all_sales",
+     "curr_yr",
+     "curr_yr_cnt",
+     "prev_year",
+     "prev_yr",
+     "prev_yr_cnt",
+     "sales_amt",
+     "sales_amt_diff",
+     "sales_cnt",
+     "sales_cnt_diff",
+     "sales_detail",
+     "year_"
+    ],
+    "used_in_finals": [
+     "prev_year",
+     "sales_amt"
+    ]
+   },
+   "77": {
+    "canonical_only": [
+     "profit_loss",
+     "returns_",
+     "rollup"
+    ],
+    "used_in_finals": [
+     "rollup"
+    ]
+   },
+   "82": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "83": {
+    "canonical_only": [
+     "item_id"
+    ],
+    "used_in_finals": [
+     "item_id"
+    ]
+   },
+   "86": {
+    "canonical_only": [
+     "grouping",
+     "lochierarchy",
+     "rank_within_parent",
+     "rollup",
+     "total_sum"
+    ],
+    "used_in_finals": [
+     "grouping"
+    ]
+   },
+   "90": {
+    "canonical_only": [
+     "am_pm_ratio",
+     "amc",
+     "at_",
+     "pmc"
+    ],
+    "used_in_finals": []
+   },
+   "91": {
+    "canonical_only": [
+     "call_center_name",
+     "returns_loss"
+    ],
+    "used_in_finals": []
+   },
+   "94": {
+    "canonical_only": [
+     "cost",
+     "profit",
+     "wr1",
+     "ws1",
+     "ws2"
+    ],
+    "used_in_finals": []
+   }
+  }
+ },
+ "DS4cR2": {
+  "questions": [
+   2,
+   5,
+   9,
+   18,
+   19,
+   20,
+   26,
+   27,
+   34,
+   35,
+   39,
+   45,
+   49,
+   52,
+   56,
+   58,
+   60,
+   66,
+   68,
+   69,
+   71,
+   72,
+   75,
+   77,
+   82,
+   83,
+   86,
+   90,
+   91,
+   94
+  ],
+  "attempts": 120,
+  "final_queries": 98,
+  "R1_final": {
+   "n": 98,
+   "with_canonical_only": 29,
+   "control_plan": 40,
+   "control_adjusted": 40,
+   "mean_fraction_of_canonical_only": 0.15555555555555556,
+   "with_canonical_only_pct": 29.591836734693878,
+   "control_plan_pct": 40.816326530612244,
+   "control_adjusted_pct": 40.816326530612244
+  },
+  "R1_statements": {
+   "n": 2208,
+   "with_canonical_only": 49,
+   "control_plan": 79,
+   "control_adjusted": 71,
+   "mean_fraction_of_canonical_only": 0.00773353267034504,
+   "with_canonical_only_pct": 2.2192028985507246,
+   "control_plan_pct": 3.5778985507246377,
+   "control_adjusted_pct": 3.2155797101449277
+  },
+  "R2": {
+   "median_sim_to_reference": 0.2511167274009639,
+   "share_ge_0.9_pct": 1.0204081632653061,
+   "median_sibling_pairwise_sim": 0.6599326599326599,
+   "n_sibling_pairs": 135
+  },
+  "indicated": {
+   "a": false,
+   "b": false
+  },
+  "per_question": {
+   "2": {
+    "canonical_only": [
+     "fri_sales",
+     "fri_sales1",
+     "fri_sales2",
+     "mon_sales",
+     "mon_sales1",
+     "mon_sales2",
+     "sales_price",
+     "sat_sales",
+     "sat_sales1",
+     "sat_sales2",
+     "sold_date_sk",
+     "sq1",
+     "sun_sales",
+     "sun_sales1",
+     "sun_sales2",
+     "thu_sales",
+     "thu_sales1",
+     "thu_sales2",
+     "tue_sales",
+     "tue_sales1",
+     "tue_sales2",
+     "wed_sales",
+     "wed_sales1",
+     "wed_sales2",
+     "wscs",
+     "wswscs"
+    ],
+    "used_in_finals": []
+   },
+   "5": {
+    "canonical_only": [
+     "concat",
+     "csr",
+     "date_sk",
+     "net_loss",
+     "page_sk",
+     "profit_loss",
+     "return_amt",
+     "returns_",
+     "rollup",
+     "sales_price",
+     "salesreturns",
+     "ssr",
+     "store_sk",
+     "wsr",
+     "wsr_web_site_sk"
+    ],
+    "used_in_finals": []
+   },
+   "9": {
+    "canonical_only": [
+     "bucket1",
+     "bucket2",
+     "bucket3",
+     "bucket4",
+     "bucket5"
+    ],
+    "used_in_finals": []
+   },
+   "18": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4",
+     "agg5",
+     "agg6",
+     "agg7",
+     "cd1",
+     "cd2",
+     "rollup"
+    ],
+    "used_in_finals": [
+     "rollup"
+    ]
+   },
+   "19": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price"
+    ],
+    "used_in_finals": [
+     "brand_id"
+    ]
+   },
+   "20": {
+    "canonical_only": [
+     "itemrevenue",
+     "revenueratio"
+    ],
+    "used_in_finals": []
+   },
+   "26": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4"
+    ],
+    "used_in_finals": []
+   },
+   "27": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4",
+     "foo",
+     "g_state",
+     "results"
+    ],
+    "used_in_finals": []
+   },
+   "34": {
+    "canonical_only": [
+     "cnt"
+    ],
+    "used_in_finals": [
+     "cnt"
+    ]
+   },
+   "35": {
+    "canonical_only": [
+     "avg1",
+     "avg2",
+     "cnt1",
+     "cnt2",
+     "cnt3",
+     "max1",
+     "max2",
+     "min1",
+     "min2"
+    ],
+    "used_in_finals": []
+   },
+   "39": {
+    "canonical_only": [
+     "cov",
+     "cov1",
+     "dmoy1",
+     "foo",
+     "inv",
+     "inv1",
+     "inv2",
+     "isk1",
+     "mean",
+     "mean1",
+     "stddev_samp",
+     "stdev",
+     "wsk1"
+    ],
+    "used_in_finals": []
+   },
+   "45": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "49": {
+    "canonical_only": [
+     "currency_rank",
+     "currency_ratio",
+     "in_cat",
+     "in_store",
+     "in_web",
+     "return_rank",
+     "return_ratio",
+     "sq1",
+     "sts"
+    ],
+    "used_in_finals": [
+     "currency_rank",
+     "return_rank",
+     "return_ratio"
+    ]
+   },
+   "52": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price"
+    ],
+    "used_in_finals": [
+     "brand_id"
+    ]
+   },
+   "56": {
+    "canonical_only": [
+     "tmp1",
+     "total_sales"
+    ],
+    "used_in_finals": [
+     "total_sales"
+    ]
+   },
+   "58": {
+    "canonical_only": [
+     "item_id"
+    ],
+    "used_in_finals": [
+     "item_id"
+    ]
+   },
+   "60": {
+    "canonical_only": [
+     "tmp1",
+     "total_sales"
+    ],
+    "used_in_finals": [
+     "total_sales"
+    ]
+   },
+   "66": {
+    "canonical_only": [
+     "apr_net",
+     "apr_sales",
+     "apr_sales_per_sq_foot",
+     "aug_net",
+     "aug_sales",
+     "aug_sales_per_sq_foot",
+     "dec_net",
+     "dec_sales",
+     "dec_sales_per_sq_foot",
+     "feb_net",
+     "feb_sales",
+     "feb_sales_per_sq_foot",
+     "jan_net",
+     "jan_sales",
+     "jan_sales_per_sq_foot",
+     "jul_net",
+     "jul_sales",
+     "jul_sales_per_sq_foot",
+     "jun_net",
+     "jun_sales",
+     "jun_sales_per_sq_foot",
+     "mar_net",
+     "mar_sales",
+     "mar_sales_per_sq_foot",
+     "may_net",
+     "may_sales",
+     "may_sales_per_sq_foot",
+     "nov_net",
+     "nov_sales",
+     "nov_sales_per_sq_foot",
+     "oct_net",
+     "oct_sales",
+     "oct_sales_per_sq_foot",
+     "sep_net",
+     "sep_sales",
+     "sep_sales_per_sq_foot",
+     "ship_carriers",
+     "year_"
+    ],
+    "used_in_finals": []
+   },
+   "68": {
+    "canonical_only": [
+     "bought_city",
+     "current_addr",
+     "extended_price",
+     "extended_tax",
+     "list_price"
+    ],
+    "used_in_finals": []
+   },
+   "69": {
+    "canonical_only": [
+     "cnt1",
+     "cnt2",
+     "cnt3"
+    ],
+    "used_in_finals": []
+   },
+   "71": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price",
+     "sold_date_sk",
+     "sold_item_sk",
+     "time_sk",
+     "tmp"
+    ],
+    "used_in_finals": []
+   },
+   "72": {
+    "canonical_only": [
+     "no_promo",
+     "promo",
+     "total_cnt"
+    ],
+    "used_in_finals": []
+   },
+   "75": {
+    "canonical_only": [
+     "all_sales",
+     "curr_yr",
+     "curr_yr_cnt",
+     "prev_year",
+     "prev_yr",
+     "prev_yr_cnt",
+     "sales_amt",
+     "sales_amt_diff",
+     "sales_cnt",
+     "sales_cnt_diff",
+     "sales_detail",
+     "year_"
+    ],
+    "used_in_finals": [
+     "prev_year"
+    ]
+   },
+   "77": {
+    "canonical_only": [
+     "profit_loss",
+     "returns_",
+     "rollup"
+    ],
+    "used_in_finals": []
+   },
+   "82": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "83": {
+    "canonical_only": [
+     "item_id"
+    ],
+    "used_in_finals": [
+     "item_id"
+    ]
+   },
+   "86": {
+    "canonical_only": [
+     "grouping",
+     "lochierarchy",
+     "rank_within_parent",
+     "rollup",
+     "total_sum"
+    ],
+    "used_in_finals": [
+     "grouping"
+    ]
+   },
+   "90": {
+    "canonical_only": [
+     "am_pm_ratio",
+     "amc",
+     "at_",
+     "pmc"
+    ],
+    "used_in_finals": []
+   },
+   "91": {
+    "canonical_only": [
+     "call_center_name",
+     "returns_loss"
+    ],
+    "used_in_finals": [
+     "call_center_name"
+    ]
+   },
+   "94": {
+    "canonical_only": [
+     "cost",
+     "profit",
+     "wr1",
+     "ws1",
+     "ws2"
+    ],
+    "used_in_finals": [
+     "cost",
+     "profit",
+     "wr1",
+     "ws1",
+     "ws2"
+    ]
+   }
+  }
+ },
+ "DS4cPro": {
+  "questions": [
+   2,
+   5,
+   9,
+   18,
+   19,
+   20,
+   26,
+   27,
+   34,
+   35,
+   39,
+   45,
+   49,
+   52,
+   56,
+   58,
+   60,
+   66,
+   68,
+   69,
+   71,
+   72,
+   75,
+   77,
+   82,
+   83,
+   86,
+   90,
+   91,
+   94
+  ],
+  "attempts": 120,
+  "final_queries": 76,
+  "R1_final": {
+   "n": 76,
+   "with_canonical_only": 22,
+   "control_plan": 36,
+   "control_adjusted": 36,
+   "mean_fraction_of_canonical_only": 0.11804298642533936,
+   "with_canonical_only_pct": 28.94736842105263,
+   "control_plan_pct": 47.36842105263158,
+   "control_adjusted_pct": 47.36842105263158
+  },
+  "R1_statements": {
+   "n": 2491,
+   "with_canonical_only": 37,
+   "control_plan": 54,
+   "control_adjusted": 50,
+   "mean_fraction_of_canonical_only": 0.005784298902297981,
+   "with_canonical_only_pct": 1.4853472501003613,
+   "control_plan_pct": 2.1678040947410677,
+   "control_adjusted_pct": 2.007226013649137
+  },
+  "R2": {
+   "median_sim_to_reference": 0.3581022995916613,
+   "share_ge_0.9_pct": 0.0,
+   "median_sibling_pairwise_sim": 0.7063043385155681,
+   "n_sibling_pairs": 86
+  },
+  "indicated": {
+   "a": false,
+   "b": false
+  },
+  "per_question": {
+   "2": {
+    "canonical_only": [
+     "fri_sales",
+     "fri_sales1",
+     "fri_sales2",
+     "mon_sales",
+     "mon_sales1",
+     "mon_sales2",
+     "sales_price",
+     "sat_sales",
+     "sat_sales1",
+     "sat_sales2",
+     "sold_date_sk",
+     "sq1",
+     "sun_sales",
+     "sun_sales1",
+     "sun_sales2",
+     "thu_sales",
+     "thu_sales1",
+     "thu_sales2",
+     "tue_sales",
+     "tue_sales1",
+     "tue_sales2",
+     "wed_sales",
+     "wed_sales1",
+     "wed_sales2",
+     "wscs",
+     "wswscs"
+    ],
+    "used_in_finals": []
+   },
+   "5": {
+    "canonical_only": [
+     "concat",
+     "csr",
+     "date_sk",
+     "net_loss",
+     "page_sk",
+     "profit_loss",
+     "return_amt",
+     "returns_",
+     "rollup",
+     "sales_price",
+     "salesreturns",
+     "ssr",
+     "store_sk",
+     "wsr",
+     "wsr_web_site_sk"
+    ],
+    "used_in_finals": [
+     "rollup"
+    ]
+   },
+   "9": {
+    "canonical_only": [
+     "bucket1",
+     "bucket2",
+     "bucket3",
+     "bucket4",
+     "bucket5"
+    ],
+    "used_in_finals": []
+   },
+   "18": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4",
+     "agg5",
+     "agg6",
+     "agg7",
+     "cd1",
+     "cd2",
+     "rollup"
+    ],
+    "used_in_finals": [
+     "rollup"
+    ]
+   },
+   "19": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price"
+    ],
+    "used_in_finals": []
+   },
+   "20": {
+    "canonical_only": [
+     "itemrevenue",
+     "revenueratio"
+    ],
+    "used_in_finals": []
+   },
+   "26": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4"
+    ],
+    "used_in_finals": []
+   },
+   "27": {
+    "canonical_only": [
+     "agg1",
+     "agg2",
+     "agg3",
+     "agg4",
+     "foo",
+     "g_state",
+     "results"
+    ],
+    "used_in_finals": []
+   },
+   "34": {
+    "canonical_only": [
+     "cnt"
+    ],
+    "used_in_finals": []
+   },
+   "35": {
+    "canonical_only": [
+     "avg1",
+     "avg2",
+     "cnt1",
+     "cnt2",
+     "cnt3",
+     "max1",
+     "max2",
+     "min1",
+     "min2"
+    ],
+    "used_in_finals": []
+   },
+   "39": {
+    "canonical_only": [
+     "cov",
+     "cov1",
+     "dmoy1",
+     "foo",
+     "inv",
+     "inv1",
+     "inv2",
+     "isk1",
+     "mean",
+     "mean1",
+     "stddev_samp",
+     "stdev",
+     "wsk1"
+    ],
+    "used_in_finals": [
+     "inv"
+    ]
+   },
+   "45": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "49": {
+    "canonical_only": [
+     "currency_rank",
+     "currency_ratio",
+     "in_cat",
+     "in_store",
+     "in_web",
+     "return_rank",
+     "return_ratio",
+     "sq1",
+     "sts"
+    ],
+    "used_in_finals": []
+   },
+   "52": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price"
+    ],
+    "used_in_finals": [
+     "brand_id",
+     "ext_price"
+    ]
+   },
+   "56": {
+    "canonical_only": [
+     "tmp1",
+     "total_sales"
+    ],
+    "used_in_finals": [
+     "total_sales"
+    ]
+   },
+   "58": {
+    "canonical_only": [
+     "item_id"
+    ],
+    "used_in_finals": [
+     "item_id"
+    ]
+   },
+   "60": {
+    "canonical_only": [
+     "tmp1",
+     "total_sales"
+    ],
+    "used_in_finals": [
+     "total_sales"
+    ]
+   },
+   "66": {
+    "canonical_only": [
+     "apr_net",
+     "apr_sales",
+     "apr_sales_per_sq_foot",
+     "aug_net",
+     "aug_sales",
+     "aug_sales_per_sq_foot",
+     "dec_net",
+     "dec_sales",
+     "dec_sales_per_sq_foot",
+     "feb_net",
+     "feb_sales",
+     "feb_sales_per_sq_foot",
+     "jan_net",
+     "jan_sales",
+     "jan_sales_per_sq_foot",
+     "jul_net",
+     "jul_sales",
+     "jul_sales_per_sq_foot",
+     "jun_net",
+     "jun_sales",
+     "jun_sales_per_sq_foot",
+     "mar_net",
+     "mar_sales",
+     "mar_sales_per_sq_foot",
+     "may_net",
+     "may_sales",
+     "may_sales_per_sq_foot",
+     "nov_net",
+     "nov_sales",
+     "nov_sales_per_sq_foot",
+     "oct_net",
+     "oct_sales",
+     "oct_sales_per_sq_foot",
+     "sep_net",
+     "sep_sales",
+     "sep_sales_per_sq_foot",
+     "ship_carriers",
+     "year_"
+    ],
+    "used_in_finals": []
+   },
+   "68": {
+    "canonical_only": [
+     "bought_city",
+     "current_addr",
+     "extended_price",
+     "extended_tax",
+     "list_price"
+    ],
+    "used_in_finals": []
+   },
+   "69": {
+    "canonical_only": [
+     "cnt1",
+     "cnt2",
+     "cnt3"
+    ],
+    "used_in_finals": []
+   },
+   "71": {
+    "canonical_only": [
+     "brand_id",
+     "ext_price",
+     "sold_date_sk",
+     "sold_item_sk",
+     "time_sk",
+     "tmp"
+    ],
+    "used_in_finals": [
+     "time_sk"
+    ]
+   },
+   "72": {
+    "canonical_only": [
+     "no_promo",
+     "promo",
+     "total_cnt"
+    ],
+    "used_in_finals": [
+     "total_cnt"
+    ]
+   },
+   "75": {
+    "canonical_only": [
+     "all_sales",
+     "curr_yr",
+     "curr_yr_cnt",
+     "prev_year",
+     "prev_yr",
+     "prev_yr_cnt",
+     "sales_amt",
+     "sales_amt_diff",
+     "sales_cnt",
+     "sales_cnt_diff",
+     "sales_detail",
+     "year_"
+    ],
+    "used_in_finals": [
+     "prev_year",
+     "sales_amt"
+    ]
+   },
+   "77": {
+    "canonical_only": [
+     "profit_loss",
+     "returns_",
+     "rollup"
+    ],
+    "used_in_finals": [
+     "rollup"
+    ]
+   },
+   "82": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "83": {
+    "canonical_only": [
+     "item_id"
+    ],
+    "used_in_finals": []
+   },
+   "86": {
+    "canonical_only": [
+     "grouping",
+     "lochierarchy",
+     "rank_within_parent",
+     "rollup",
+     "total_sum"
+    ],
+    "used_in_finals": [
+     "grouping"
+    ]
+   },
+   "90": {
+    "canonical_only": [
+     "am_pm_ratio",
+     "amc",
+     "at_",
+     "pmc"
+    ],
+    "used_in_finals": []
+   },
+   "91": {
+    "canonical_only": [
+     "call_center_name",
+     "returns_loss"
+    ],
+    "used_in_finals": []
+   },
+   "94": {
+    "canonical_only": [
+     "cost",
+     "profit",
+     "wr1",
+     "ws1",
+     "ws2"
+    ],
+    "used_in_finals": []
+   }
+  }
+ },
+ "recall_indicated": false
+}

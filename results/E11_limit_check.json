@@ -1,0 +1,42 @@
+{
+ "DS4b": {
+  "prefix": "E11",
+  "c0_leave_one_out_per_run": [
+   1,
+   1,
+   1
+  ],
+  "configs": {
+   "C6": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   }
+  }
+ },
+ "N4": {
+  "prefix": "E11",
+  "c0_leave_one_out_per_run": [
+   14,
+   14,
+   14
+  ],
+  "configs": {
+   "C6": {
+    "per_run": [
+     13,
+     13,
+     13
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   }
+  }
+ }
+}

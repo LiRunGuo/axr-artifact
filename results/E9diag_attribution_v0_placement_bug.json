@@ -1,0 +1,154 @@
+{
+ "N4": {
+  "seq_saving_pct": 56.9005581097838,
+  "seq_unplaced_events": 0,
+  "C5": {
+   "unplaced_events": 0,
+   "lost_reuse_count": {
+    "in_flight": 20,
+    "realized": 40,
+    "other": 25,
+    "inverted": 3
+   },
+   "lost_reuse_seq_saving_s": {
+    "in_flight": 30.627782333642244,
+    "realized": 122.13339533191174,
+    "other": 4.019743919372559,
+    "inverted": 2.055500688031316
+   },
+   "lost_reuse_pct_of_seq_off": {
+    "in_flight": 4.636354019125886,
+    "realized": 18.488235685762138,
+    "other": 0.6084983781528495,
+    "inverted": 0.31115634728153385
+   },
+   "decomposition": {
+    "saving_s": {
+     "store": -2.4929203096156227,
+     "untouched": -13.44370355332891,
+     "hit": 249.53690227369466
+    },
+    "saving_pct_of_c0": {
+     "store": -0.28312050074702805,
+     "untouched": -1.526798938270092,
+     "hit": 28.3398600645537
+    },
+    "c0_total_s": 880.51564723781,
+    "run_total_s": 646.9153688270599,
+    "reduction_pct": 26.529940625536575
+   }
+  },
+  "C6": {
+   "unplaced_events": 0,
+   "lost_reuse_count": {
+    "realized": 45,
+    "in_flight": 12,
+    "other": 25,
+    "inverted": 6
+   },
+   "lost_reuse_seq_saving_s": {
+    "realized": 140.26128128170967,
+    "in_flight": 0.13375051319599152,
+    "other": 4.019743919372559,
+    "inverted": 14.42164655867964
+   },
+   "lost_reuse_pct_of_seq_off": {
+    "realized": 21.23238790566615,
+    "in_flight": 0.020246804768990313,
+    "other": 0.6084983781528495,
+    "inverted": 2.1831113417344157
+   },
+   "decomposition": {
+    "saving_s": {
+     "store": 48.32615877191226,
+     "untouched": 0.7686214431499437,
+     "hit": 387.6965894453849
+    },
+    "saving_pct_of_c0": {
+     "store": 5.488392957412183,
+     "untouched": 0.08729219583560156,
+     "hit": 44.03063030868271
+    },
+    "c0_total_s": 880.51564723781,
+    "run_total_s": 443.72427757736295,
+    "reduction_pct": 49.606315461930485
+   }
+  }
+ },
+ "H4o": {
+  "seq_saving_pct": 38.37372193994296,
+  "seq_unplaced_events": 0,
+  "C5": {
+   "unplaced_events": 0,
+   "lost_reuse_count": {
+    "realized": 38,
+    "in_flight": 12,
+    "other": 26,
+    "inverted": 4
+   },
+   "lost_reuse_seq_saving_s": {
+    "realized": 211.2026436002925,
+    "in_flight": 126.80733975209296,
+    "other": 1.5572776095941663,
+    "inverted": 0.00017593055963516235
+   },
+   "lost_reuse_pct_of_seq_off": {
+    "realized": 18.431112195890957,
+    "in_flight": 11.066150813228038,
+    "other": 0.13589961684806867,
+    "inverted": 1.5353008030800383e-05
+   },
+   "decomposition": {
+    "saving_s": {
+     "untouched": 150.32356230511016,
+     "store": 434.35149768119066,
+     "hit": 765.7000830811444
+    },
+    "saving_pct_of_c0": {
+     "untouched": 4.218932779539677,
+     "store": 12.190369515657975,
+     "hit": 21.48989240456203
+    },
+    "c0_total_s": 3563.0708086681534,
+    "run_total_s": 2212.6956656007096,
+    "reduction_pct": 37.89919469975964
+   }
+  },
+  "C6": {
+   "unplaced_events": 0,
+   "lost_reuse_count": {
+    "realized": 45,
+    "other": 26,
+    "inverted": 3,
+    "in_flight": 6
+   },
+   "lost_reuse_seq_saving_s": {
+    "realized": 320.45807173568755,
+    "other": 1.5572776095941663,
+    "inverted": 0.0,
+    "in_flight": 17.552087547257543
+   },
+   "lost_reuse_pct_of_seq_off": {
+    "realized": 27.965552767499307,
+    "other": 0.13589961684806867,
+    "inverted": 0.0,
+    "in_flight": 1.531725594627719
+   },
+   "decomposition": {
+    "saving_s": {
+     "untouched": 20.597210903652016,
+     "store": 420.5333197608902,
+     "hit": 925.3349838467934
+    },
+    "saving_pct_of_c0": {
+     "untouched": 0.5780747004393967,
+     "store": 11.802552975872015,
+     "hit": 25.970154216291764
+    },
+    "c0_total_s": 3563.0708086681534,
+    "run_total_s": 2196.6052941568196,
+    "reduction_pct": 38.35078189260312
+   }
+  }
+ }
+}

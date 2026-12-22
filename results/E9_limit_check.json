@@ -1,0 +1,396 @@
+{
+ "N4": {
+  "prefix": "E9",
+  "c0_leave_one_out_per_run": [
+   14,
+   14,
+   14
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     11,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     14,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     14,
+     14,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     13,
+     13,
+     14
+    ],
+    "distinct": 7,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "N16": {
+  "prefix": "E9",
+  "c0_leave_one_out_per_run": [
+   27,
+   27,
+   27
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     27,
+     27,
+     27
+    ],
+    "distinct": 11,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "DS4": {
+  "prefix": "E9L",
+  "c0_leave_one_out_per_run": [
+   4,
+   6,
+   4
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     4,
+     2,
+     2
+    ],
+    "distinct": 4,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     3,
+     2,
+     2
+    ],
+    "distinct": 4,
+    "ordered_distinct": []
+   },
+   "C5": {
+    "per_run": [
+     4,
+     3,
+     3
+    ],
+    "distinct": 6,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     2,
+     3,
+     4
+    ],
+    "distinct": 6,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "DS4b": {
+  "prefix": "E9L",
+  "c0_leave_one_out_per_run": [
+   1,
+   2,
+   1
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C1i": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C5": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   },
+   "C6": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": [
+     "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30"
+    ]
+   }
+  }
+ },
+ "H4o": {
+  "prefix": "E9L",
+  "c0_leave_one_out_per_run": [
+   34,
+   34,
+   34
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     34,
+     34,
+     34
+    ],
+    "distinct": 12,
+    "ordered_distinct": [
+     "SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'shop' AND table_name IN ('vendor', 'purchase_line') ORDER BY table_name, ordinal_position; SELECT * FROM shop.purchase_line LIMIT 5"
+    ]
+   },
+   "C1i": {
+    "per_run": [
+     34,
+     34,
+     34
+    ],
+    "distinct": 12,
+    "ordered_distinct": [
+     "SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'shop' AND table_name IN ('vendor', 'purchase_line') ORDER BY table_name, ordinal_position; SELECT * FROM shop.purchase_line LIMIT 5"
+    ]
+   },
+   "C5": {
+    "per_run": [
+     34,
+     34,
+     34
+    ],
+    "distinct": 12,
+    "ordered_distinct": [
+     "SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'shop' AND table_name IN ('vendor', 'purchase_line') ORDER BY table_name, ordinal_position; SELECT * FROM shop.purchase_line LIMIT 5"
+    ]
+   },
+   "C6": {
+    "per_run": [
+     28,
+     28,
+     34
+    ],
+    "distinct": 12,
+    "ordered_distinct": [
+     "SELECT table_name, column_name, data_type FROM information_schema.columns WHERE table_schema = 'shop' AND table_name IN ('vendor', 'purchase_line') ORDER BY table_name, ordinal_position; SELECT * FROM shop.purchase_line LIMIT 5"
+    ]
+   }
+  }
+ },
+ "DS4bR2": {
+  "prefix": "E9r",
+  "c0_leave_one_out_per_run": [
+   1,
+   1,
+   1
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     1,
+     1,
+     1
+    ],
+    "distinct": 1,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "DS4bPro": {
+  "prefix": "E9r",
+  "c0_leave_one_out_per_run": [
+   1,
+   0,
+   0
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     0,
+     0,
+     0
+    ],
+    "distinct": 0,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "H4oR2": {
+  "prefix": "E9rL",
+  "c0_leave_one_out_per_run": [
+   37,
+   38,
+   39
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     39,
+     38,
+     38
+    ],
+    "distinct": 20,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     39,
+     39,
+     38
+    ],
+    "distinct": 20,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     30,
+     32,
+     32
+    ],
+    "distinct": 20,
+    "ordered_distinct": []
+   }
+  }
+ },
+ "H4oPro": {
+  "prefix": "E9rL",
+  "c0_leave_one_out_per_run": [
+   35,
+   36,
+   35
+  ],
+  "configs": {
+   "C1": {
+    "per_run": [
+     36,
+     35,
+     36
+    ],
+    "distinct": 9,
+    "ordered_distinct": []
+   },
+   "C1i": {
+    "per_run": [
+     32,
+     36,
+     36
+    ],
+    "distinct": 9,
+    "ordered_distinct": []
+   },
+   "C6": {
+    "per_run": [
+     24,
+     25,
+     24
+    ],
+    "distinct": 9,
+    "ordered_distinct": []
+   }
+  }
+ }
+}

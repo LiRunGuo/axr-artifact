@@ -1,0 +1,48 @@
+% Fig. shape: one attempt, more attempts, concurrency (data: figures/shape_*.dat, written by tools/make_evalfigs.py)
+\begin{tikzpicture}
+  \pgfplotsset{evalpanel/.style={height=3.7cm, ymin=-2, ymax=62, ytick={0,20,40,60}, ymajorgrids, grid style={black!12},
+      axis x line*=bottom, axis y line*=left, axis line style={black!50}, ticklabel style={font=\scriptsize},
+      label style={font=\scriptsize}, title style={font=\scriptsize, yshift=-4pt}, xlabel style={yshift=2pt},
+      ylabel style={yshift=-3pt}},
+    evalsweep/.style={evalpanel, width=4.4cm, log basis x=2, enlarge x limits=0.14, log ticks with fixed point,
+      yticklabels={}},
+    evalsh/.style={cbBlue, line width=0.9pt, mark=square*, mark size=1.5pt, mark options={solid, draw=white, line width=0.3pt}},
+    evalaxr/.style={cbOrange!92!black, line width=0.9pt, mark=*, mark size=1.8pt, mark options={solid, draw=white, line width=0.3pt}},
+    evaleb/.style={error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt, black!65}, error mark options={rotate=90, mark size=1.2pt, line width=0.4pt, black!65}}}
+  \begin{axis}[evalpanel, name=a, width=5.75cm, ybar=0.8pt, bar width=5.5pt, enlarge x limits=0.13,
+      xtick={0,...,4}, xticklabels from table={figures/shape_single.dat}{workload},
+      ylabel={DB time saved (\%)}, title={(a) One attempt per question},
+      legend to name=shapelegend, legend columns=3, legend style={font=\scriptsize, draw=none, fill=none, /tikz/every even column/.append style={column sep=6pt}},
+      legend image code/.code={\draw[#1] (0cm,-0.07cm) rectangle (0.2cm,0.09cm);}]
+    \addplot[fill=cbBlue, draw=none, evaleb] table[x expr=\coordindex, y=sh, y error minus=shlo, y error plus=shhi] {figures/shape_single.dat};
+    \addplot[fill=cbOrange, draw=none, evaleb] table[x expr=\coordindex, y=axr, y error minus=axrlo, y error plus=axrhi] {figures/shape_single.dat};
+    \addplot[draw=none, fill=none, forget plot, mark=-, mark size=2.6pt, only marks, mark options={black!70, line width=0.9pt}, bar shift=-3.1pt]
+      table[x expr=\coordindex-0.13, y=allsh] {figures/shape_single.dat};
+    \addplot[draw=none, fill=none, forget plot, mark=-, mark size=2.6pt, only marks, mark options={black!70, line width=0.9pt}, bar shift=3.1pt]
+      table[x expr=\coordindex+0.13, y=allaxr] {figures/shape_single.dat};
+    \legend{\cfg{Stmt+Sh} (statements + in flight), \sys (+ subtrees)}
+    \addlegendimage{legend image code/.code={\draw[black!70, line width=0.9pt] (0cm,0.01cm) -- (0.2cm,0.01cm);}}
+    \addlegendentry{all recorded attempts}
+  \end{axis}
+  \begin{semilogxaxis}[evalsweep, name=b, at={(a.south east)}, anchor=south west, xshift=4mm, xtick={1,2,4,8,16},
+      xlabel={attempts per question $K$}, title={(b) \wl{TPCH-16}}]
+    \addplot[evalsh, evaleb] table[x=x, y=sh, y error minus=shlo, y error plus=shhi] {figures/shape_k_tpch16.dat};
+    \addplot[evalaxr, evaleb] table[x=x, y=axr, y error minus=axrlo, y error plus=axrhi] {figures/shape_k_tpch16.dat};
+  \end{semilogxaxis}
+  \begin{semilogxaxis}[evalsweep, name=c, at={(b.south east)}, anchor=south west, xshift=2.4mm, xtick={1,2,4},
+      xlabel={attempts per question $K$}, title={(c) \wl{DS-B}}]
+    \addplot[evalsh, evaleb] table[x=x, y=sh, y error minus=shlo, y error plus=shhi] {figures/shape_k_dsb.dat};
+    \addplot[evalaxr, evaleb] table[x=x, y=axr, y error minus=axrlo, y error plus=axrhi] {figures/shape_k_dsb.dat};
+  \end{semilogxaxis}
+  \begin{semilogxaxis}[evalsweep, name=d, at={(c.south east)}, anchor=south west, xshift=2.4mm, xtick={1,2,4,8},
+      xlabel={connections $W$}, title={(d) \wl{TPCH-4}}]
+    \addplot[evalsh, evaleb] table[x=x, y=sh, y error minus=shlo, y error plus=shhi] {figures/shape_w_tpch4.dat};
+    \addplot[evalaxr, evaleb] table[x=x, y=axr, y error minus=axrlo, y error plus=axrhi] {figures/shape_w_tpch4.dat};
+  \end{semilogxaxis}
+  \begin{semilogxaxis}[evalsweep, name=e, at={(d.south east)}, anchor=south west, xshift=2.4mm, xtick={1,2,4,8},
+      xlabel={connections $W$}, title={(e) \wl{DS-B}}]
+    \addplot[evalsh, evaleb] table[x=x, y=sh, y error minus=shlo, y error plus=shhi] {figures/shape_w_dsb.dat};
+    \addplot[evalaxr, evaleb] table[x=x, y=axr, y error minus=axrlo, y error plus=axrhi] {figures/shape_w_dsb.dat};
+  \end{semilogxaxis}
+  \node[anchor=south, inner sep=1pt] at ($(a.north west)!0.5!(e.north east)+(0,0.42)$) {\pgfplotslegendfromname{shapelegend}};
+\end{tikzpicture}

@@ -1,0 +1,5 @@
+\echo Use "CREATE EXTENSION axr" to load this file. \quit
+CREATE FUNCTION axr_stats() RETURNS text AS 'MODULE_PATHNAME', 'axr_stats' LANGUAGE C STRICT;
+CREATE FUNCTION axr_reset() RETURNS void AS 'MODULE_PATHNAME', 'axr_reset' LANGUAGE C STRICT;
+CREATE FUNCTION axr_last() RETURNS text AS 'MODULE_PATHNAME', 'axr_last' LANGUAGE C STRICT;
+CREATE FUNCTION axr_entries() RETURNS text AS 'MODULE_PATHNAME', 'axr_entries' LANGUAGE C STRICT;

@@ -1,0 +1,45 @@
+{
+ "sf": 10.0,
+ "settings": {
+  "shared_buffers": "32GB",
+  "work_mem": "256MB",
+  "maintenance_work_mem": "4GB",
+  "effective_cache_size": "64GB",
+  "max_parallel_workers_per_gather": "4",
+  "jit": "off",
+  "max_wal_size": "16GB",
+  "checkpoint_timeout": "30min"
+ },
+ "steps": {
+  "dbgen_export_s": 37.1,
+  "copy_s": 212.7,
+  "index_analyze_s": 66.0
+ },
+ "shared_buffers_effective": "32GB",
+ "db_size": "16 GB",
+ "pg_uri": "postgresql://postgres@/tpch?host=<pgdata>",
+ "gold_times_warm_s": {
+  "1": 11.087,
+  "2": 2.528,
+  "3": 2.881,
+  "4": 1.044,
+  "5": 1.803,
+  "6": 1.892,
+  "7": 3.938,
+  "8": 0.918,
+  "9": 5.568,
+  "10": 6.523,
+  "11": 0.667,
+  "12": 2.928,
+  "13": 12.144,
+  "14": 2.304,
+  "15": 2.323,
+  "16": 1.462,
+  "17": 7.781,
+  "18": 27.458,
+  "19": 0.22,
+  "20": 3.322,
+  "21": 5.095,
+  "22": 0.384
+ }
+}

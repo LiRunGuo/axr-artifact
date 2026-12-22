@@ -1,0 +1,309 @@
+{
+ "canonical_only_identifiers": {
+  "H4o": {
+   "1": [
+    "avg_disc",
+    "avg_price",
+    "avg_qty",
+    "count_order",
+    "sum_base_price",
+    "sum_charge",
+    "sum_disc_price",
+    "sum_qty"
+   ],
+   "2": [],
+   "3": [
+    "revenue"
+   ],
+   "4": [
+    "order_count"
+   ],
+   "5": [
+    "revenue"
+   ],
+   "6": [
+    "revenue"
+   ],
+   "7": [
+    "cust_nation",
+    "l_year",
+    "revenue",
+    "shipping",
+    "supp_nation",
+    "volume"
+   ],
+   "8": [
+    "all_nations",
+    "mkt_share",
+    "o_year",
+    "volume"
+   ],
+   "9": [
+    "amount",
+    "o_year",
+    "profit",
+    "sum_profit"
+   ],
+   "10": [
+    "revenue"
+   ],
+   "11": [],
+   "12": [
+    "high_line_count",
+    "low_line_count"
+   ],
+   "13": [
+    "c_count",
+    "c_orders",
+    "custdist"
+   ],
+   "14": [
+    "promo_revenue"
+   ],
+   "15": [
+    "revenue",
+    "supplier_no",
+    "total_revenue"
+   ],
+   "16": [
+    "supplier_cnt"
+   ],
+   "17": [
+    "avg_yearly"
+   ],
+   "18": [],
+   "19": [
+    "revenue"
+   ],
+   "20": [],
+   "21": [
+    "numwait"
+   ],
+   "22": [
+    "cntrycode",
+    "custsale",
+    "numcust",
+    "totacctbal"
+   ]
+  }
+ },
+ "H4o": {
+  "questions": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "attempts": 88,
+  "final_queries": 86,
+  "R1_final": {
+   "n": 86,
+   "with_canonical_only": 5,
+   "control_plan": 1,
+   "control_adjusted": 1,
+   "mean_fraction_of_canonical_only": 0.02142857142857143,
+   "with_canonical_only_pct": 5.813953488372093,
+   "control_plan_pct": 1.1627906976744187,
+   "control_adjusted_pct": 1.1627906976744187
+  },
+  "R1_statements": {
+   "n": 688,
+   "with_canonical_only": 2,
+   "control_plan": 0,
+   "control_adjusted": 0,
+   "mean_fraction_of_canonical_only": 0.0036429872495446266,
+   "with_canonical_only_pct": 0.29069767441860467,
+   "control_plan_pct": 0.0,
+   "control_adjusted_pct": 0.0
+  },
+  "R2": {
+   "median_sim_to_reference": 0.484375,
+   "share_ge_0.9_pct": 0.0,
+   "median_sibling_pairwise_sim": 0.9019607843137255,
+   "n_sibling_pairs": 127
+  },
+  "indicated": {
+   "a": false,
+   "b": false
+  },
+  "per_question": {
+   "1": {
+    "canonical_only": [
+     "avg_disc",
+     "avg_price",
+     "avg_qty",
+     "count_order",
+     "sum_base_price",
+     "sum_charge",
+     "sum_disc_price",
+     "sum_qty"
+    ],
+    "used_in_finals": [
+     "avg_qty"
+    ]
+   },
+   "2": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "3": {
+    "canonical_only": [
+     "revenue"
+    ],
+    "used_in_finals": []
+   },
+   "4": {
+    "canonical_only": [
+     "order_count"
+    ],
+    "used_in_finals": []
+   },
+   "5": {
+    "canonical_only": [
+     "revenue"
+    ],
+    "used_in_finals": []
+   },
+   "6": {
+    "canonical_only": [
+     "revenue"
+    ],
+    "used_in_finals": []
+   },
+   "7": {
+    "canonical_only": [
+     "cust_nation",
+     "l_year",
+     "revenue",
+     "shipping",
+     "supp_nation",
+     "volume"
+    ],
+    "used_in_finals": []
+   },
+   "8": {
+    "canonical_only": [
+     "all_nations",
+     "mkt_share",
+     "o_year",
+     "volume"
+    ],
+    "used_in_finals": []
+   },
+   "9": {
+    "canonical_only": [
+     "amount",
+     "o_year",
+     "profit",
+     "sum_profit"
+    ],
+    "used_in_finals": []
+   },
+   "10": {
+    "canonical_only": [
+     "revenue"
+    ],
+    "used_in_finals": []
+   },
+   "11": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "12": {
+    "canonical_only": [
+     "high_line_count",
+     "low_line_count"
+    ],
+    "used_in_finals": []
+   },
+   "13": {
+    "canonical_only": [
+     "c_count",
+     "c_orders",
+     "custdist"
+    ],
+    "used_in_finals": []
+   },
+   "14": {
+    "canonical_only": [
+     "promo_revenue"
+    ],
+    "used_in_finals": []
+   },
+   "15": {
+    "canonical_only": [
+     "revenue",
+     "supplier_no",
+     "total_revenue"
+    ],
+    "used_in_finals": []
+   },
+   "16": {
+    "canonical_only": [
+     "supplier_cnt"
+    ],
+    "used_in_finals": []
+   },
+   "17": {
+    "canonical_only": [
+     "avg_yearly"
+    ],
+    "used_in_finals": []
+   },
+   "18": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "19": {
+    "canonical_only": [
+     "revenue"
+    ],
+    "used_in_finals": [
+     "revenue"
+    ]
+   },
+   "20": {
+    "canonical_only": [],
+    "used_in_finals": []
+   },
+   "21": {
+    "canonical_only": [
+     "numwait"
+    ],
+    "used_in_finals": []
+   },
+   "22": {
+    "canonical_only": [
+     "cntrycode",
+     "custsale",
+     "numcust",
+     "totacctbal"
+    ],
+    "used_in_finals": []
+   }
+  },
+  "leakage": {
+   "attempts_with_tpch_names": 0,
+   "pct_of_attempts": 0.0
+  }
+ },
+ "recall_indicated": false
+}

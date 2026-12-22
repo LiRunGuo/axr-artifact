@@ -1,0 +1,4 @@
+comment = 'Agentic eXecution Reuse: cross-session reuse of plan-subtree results'
+default_version = '0.1'
+module_pathname = '$libdir/axr'
+relocatable = true

@@ -1,0 +1,258 @@
+[
+ {
+  "question_id": 1,
+  "db_id": "tpch",
+  "question": "The Pricing Summary Report Query provides a summary pricing report for all lineitems shipped as of a given date. The date is within 60 - 120 days of the greatest ship date contained in the database. The query lists totals for extended price, discounted extended price, discounted extended price plus tax, average quantity, average extended price, and average discount. These aggregates are grouped by RETURNFLAG and LINESTATUS, and listed in ascending order of RETURNFLAG and LINESTATUS. A count of the number of lineitems in each group is included.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. DELTA is randomly selected within [60. 120]. Comment: 1998-12-01 is the highest possible ship date as defined in the database population. (This is ENDDATE - 30). The query will include all lineitems shipped before this date minus DELTA days. The intent is to choose DELTA so that between 95% and 97% of the rows in the table are scanned.\n\nUse these parameter values: DELTA = 90.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "DELTA = 90"
+  ]
+ },
+ {
+  "question_id": 2,
+  "db_id": "tpch",
+  "question": "The Minimum Cost Supplier Query finds, in a given region, for each part of a certain type and size, the supplier who can supply it at minimum cost. If several suppliers in that region offer the desired part type and size at the same (minimum) cost, the query lists the parts from suppliers with the 100 highest account balances. For each supplier, the query lists the supplier's account balance, name and nation; the part's number and manufacturer; the supplier's address, phone number and comment information.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. SIZE is randomly selected within [1. 50]; 2. TYPE is randomly selected within the list Syllable 3 defined for Types in Clause 4.2.2.13; 3. REGION is randomly selected within the list of values defined for R_NAME in 4.2.3.\n\nUse these parameter values: SIZE = 15; TYPE = BRASS; REGION = EUROPE.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "SIZE = 15",
+   "TYPE = BRASS",
+   "REGION = EUROPE"
+  ]
+ },
+ {
+  "question_id": 3,
+  "db_id": "tpch",
+  "question": "The Shipping Priority Query retrieves the shipping priority and potential revenue, defined as the sum of l_extendedprice * (1-l_discount), of the orders having the largest revenue among those that had not been shipped as of a given date. Orders are listed in decreasing order of revenue. If more than 10 unshipped orders exist, only the 10 orders with the largest revenue are listed.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. SEGMENT is randomly selected within the list of values defined for Segments in Clause 4.2.2.13; 2. DATE is a randomly selected day within [1995-03-01 .. 1995-03-31].\n\nUse these parameter values: SEGMENT = BUILDING; DATE = 1995-03-15.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "SEGMENT = BUILDING",
+   "DATE = 1995-03-15"
+  ]
+ },
+ {
+  "question_id": 4,
+  "db_id": "tpch",
+  "question": "The Order Priority Checking Query counts the number of orders ordered in a given quarter of a given year in which at least one lineitem was received by the customer later than its committed date. The query lists the count of such orders for each order priority sorted in ascending priority order.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. DATE is the first day of a randomly selected month between the first month of 1993 and the 10th month of 1997.\n\nUse these parameter values: DATE = 1993-07-01.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "DATE = 1993-07-01"
+  ]
+ },
+ {
+  "question_id": 5,
+  "db_id": "tpch",
+  "question": "The Local Supplier Volume Query lists for each nation in a region the revenue volume that resulted from lineitem transactions in which the customer ordering parts and the supplier filling them were both within that nation. The query is run in order to determine whether to institute local distribution centers in a given region. The query consid- ers only parts ordered in a given year. The query displays the nations and revenue volume in descending order by revenue. Revenue volume for all qualifying lineitems in a particular nation is defined as sum(l_extendedprice * (1 - l_discount)).\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. REGION is randomly selected within the list of values defined for R_NAME in C;aise 4.2.3; 2. DATE is the first of January of a randomly selected year within [1993 .. 1997].\n\nUse these parameter values: REGION = ASIA; DATE = 1994-01-01.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "REGION = ASIA",
+   "DATE = 1994-01-01"
+  ]
+ },
+ {
+  "question_id": 6,
+  "db_id": "tpch",
+  "question": "The Forecasting Revenue Change Query considers all the lineitems shipped in a given year with discounts between DISCOUNT-0.01 and DISCOUNT+0.01. The query lists the amount by which the total revenue would have increased if these discounts had been eliminated for lineitems with l_quantity less than quantity. Note that the potential revenue increase is equal to the sum of [l_extendedprice * l_discount] for all lineitems with discounts and quantities in the qualifying range.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. DATE is the first of January of a randomly selected year within [1993 .. 1997]; 2. DISCOUNT is randomly selected within [0.02 .. 0.09]; 3. QUANTITY is randomly selected within [24 .. 25].\n\nUse these parameter values: DATE = 1994-01-01; DISCOUNT = 0.06; QUANTITY = 24.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "DATE = 1994-01-01",
+   "DISCOUNT = 0.06",
+   "QUANTITY = 24"
+  ]
+ },
+ {
+  "question_id": 7,
+  "db_id": "tpch",
+  "question": "The Volume Shipping Query finds, for two given nations, the gross discounted revenues derived from lineitems in which parts were shipped from a supplier in either nation to a customer in the other nation during 1995 and 1996. The query lists the supplier nation, the customer nation, the year, and the revenue from shipments that took place in that year. The query orders the answer by Supplier nation, Customer nation, and year (all ascending).\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. NATION1 is randomly selected within the list of values defined for N_NAME in Clause 4.2.3; 2. NATION2 is randomly selected within the list of values defined for N_NAME in Clause 4.2.3 and must be dif- ferent from the value selected for NATION1 in item 1 above.\n\nUse these parameter values: NATION1 = FRANCE; NATION2 = GERMANY.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "NATION1 = FRANCE",
+   "NATION2 = GERMANY"
+  ]
+ },
+ {
+  "question_id": 8,
+  "db_id": "tpch",
+  "question": "The market share for a given nation within a given region is defined as the fraction of the revenue, the sum of [l_extendedprice * (1-l_discount)], from the products of a specified type in that region that was supplied by suppli- ers from the given nation. The query determines this for the years 1995 and 1996 presented in this order.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. NATION is randomly selected within the list of values defined for N_NAME in Clause 4.2.3; 2. REGION is the value defined in Clause 4.2.3 for R_NAME where R_REGIONKEY corresponds to N_REGIONKEY for the selected NATION in item 1 above; 3. TYPE is randomly selected within the list of 3-syllable strings defined for Types in Clause 4.2.2.13.\n\nUse these parameter values: NATION = BRAZIL; REGION = AMERICA; TYPE = ECONOMY ANODIZED STEEL.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "NATION = BRAZIL",
+   "REGION = AMERICA",
+   "TYPE = ECONOMY ANODIZED STEEL"
+  ]
+ },
+ {
+  "question_id": 9,
+  "db_id": "tpch",
+  "question": "The Product Type Profit Measure Query finds, for each nation and each year, the profit for all parts ordered in that year that contain a specified substring in their names and that were filled by a supplier in that nation. The profit is defined as the sum of [(l_extendedprice*(1-l_discount)) - (ps_supplycost * l_quantity)] for all lineitems describing parts in the specified line. The query lists the nations in ascending alphabetical order and, for each nation, the year and profit in descending order by year (most recent first).\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. COLOR is randomly selected within the list of values defined for the generation of P_NAME in Clause 4.2.3.\n\nUse these parameter values: COLOR = green.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "COLOR = green"
+  ]
+ },
+ {
+  "question_id": 10,
+  "db_id": "tpch",
+  "question": "The Returned Item Reporting Query finds the top 20 customers, in terms of their effect on lost revenue for a given quarter, who have returned parts. The query considers only parts that were ordered in the specified quarter. The query lists the customer's name, address, nation, phone number, account balance, comment information and revenue lost. The customers are listed in descending order of lost revenue. Revenue lost is defined as sum(l_extendedprice*(1-l_discount)) for all qualifying lineitems.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. DATE is the first day of a randomly selected month from the second month of 1993 to the first month of 1995.\n\nUse these parameter values: DATE = 1993-10-01.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "DATE = 1993-10-01"
+  ]
+ },
+ {
+  "question_id": 11,
+  "db_id": "tpch",
+  "question": "The Important Stock Identification Query finds, from scanning the available stock of suppliers in a given nation, all the parts that represent a significant percentage of the total value of all available parts. The query displays the part number and the value of those parts in descending order of value.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. NATION is randomly selected within the list of values defined for N_NAME in Clause 4.2.3; 2. FRACTION is chosen as 0.0001 / SF.\n\nUse these parameter values: NATION = GERMANY; FRACTION = 0.0001.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "NATION = GERMANY",
+   "FRACTION = 0.0001"
+  ]
+ },
+ {
+  "question_id": 12,
+  "db_id": "tpch",
+  "question": "The Shipping Modes and Order Priority Query counts, by ship mode, for lineitems actually received by customers in a given year, the number of lineitems belonging to orders for which the l_receiptdate exceeds the l_commitdate for two different specified ship modes. Only lineitems that were actually shipped before the l_commitdate are con- sidered. The late lineitems are partitioned into two groups, those with priority URGENT or HIGH, and those with a priority other than URGENT or HIGH.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. SHIPMODE1 is randomly selected within the list of values defined for Modes in Clause 4.2.2.13; 2. SHIPMODE2 is randomly selected within the list of values defined for Modes in Clause 4.2.2.13 and must be different from the value selected for SHIPMODE1 in item 1; 3. DATE is the first of January of a randomly selected year within [1993 .. 1997].\n\nUse these parameter values: SHIPMODE1 = MAIL; SHIPMODE2 = SHIP; DATE = 1994-01-01.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "SHIPMODE1 = MAIL",
+   "SHIPMODE2 = SHIP",
+   "DATE = 1994-01-01"
+  ]
+ },
+ {
+  "question_id": 13,
+  "db_id": "tpch",
+  "question": "This query determines the distribution of customers by the number of orders they have made, including customers who have no record of orders, past or present. It counts and reports how many customers have no orders, how many have 1, 2, 3, etc. A check is made to ensure that the orders counted do not fall into one of several special categories of orders. Special categories are identified in the order comment column by looking for a particular pattern.\n\nSubstitution parameters (from the TPC-H specification): 1. WORD1 is randomly selected from 4 possible values: special, pending, unusual, express. 2. WORD2 is randomly selected from 4 possible values: packages, requests, accounts, deposits.\n\nUse these parameter values: WORD1 = special; WORD2 = requests.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "WORD1 = special",
+   "WORD2 = requests"
+  ]
+ },
+ {
+  "question_id": 14,
+  "db_id": "tpch",
+  "question": "The Promotion Effect Query determines what percentage of the revenue in a given year and month was derived from promotional parts. The query considers only parts actually shipped in that month and gives the percentage. Revenue is defined as (l_extendedprice * (1-l_discount)).\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. DATE is the first day of a month randomly selected from a random year within [1993 .. 1997].\n\nUse these parameter values: DATE = 1995-09-01.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "DATE = 1995-09-01"
+  ]
+ },
+ {
+  "question_id": 15,
+  "db_id": "tpch",
+  "question": "The Top Supplier Query finds the supplier who contributed the most to the overall revenue for parts shipped during a given quarter of a given year. In case of a tie, the query lists all suppliers whose contribution was equal to the maximum, presented in supplier number order.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. DATE is the first day of a randomly selected month between the first month of 1993 and the 10th month of 1997.\n\nUse these parameter values: DATE = 1996-01-01.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "DATE = 1996-01-01"
+  ]
+ },
+ {
+  "question_id": 16,
+  "db_id": "tpch",
+  "question": "The Parts/Supplier Relationship Query counts the number of suppliers who can supply parts that satisfy a particular customer's requirements. The customer is interested in parts of eight different sizes as long as they are not of a given type, not of a given brand, and not from a supplier who has had complaints registered at the Better Business Bureau. Results must be presented in descending count and ascending brand, type, and size.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameters must be generated and used to build the executable query text: 1. BRAND = Brand#MN where M and N are two single character strings representing two numbers randomly and independently selected within [1 .. 5]; 2. TYPE is made of the first 2 syllables of a string randomly selected within the list of 3-syllable strings defined for Types in Clause 4.2.2.13; 3. SIZE1 is randomly selected as a set of eight different values within [1 .. 50]; 4. SIZE2 is randomly selected as a set of eight different values within [1 .. 50]; 5. SIZE3 is randomly selected as a set of eight different values within [1 .. 50]; 6. SIZE4 is randomly selected as a set of eight different values within [1 .. 50]; 7. SIZE5 is randomly selected as a set of eight different values within [1 .. 50]; 8. SIZE6 is randomly selected as a set of eight different values within [1 .. 50]; 9. SIZE7 is randomly selected as a set of eight different values within [1 .. 50]; 10. SIZE8 is randomly selected as a set of eight different values within [1 .. 50].\n\nUse these parameter values: BRAND = Brand#45; TYPE = MEDIUM POLISHED; SIZE1 = 49; SIZE2 = 14; SIZE3 = 23; SIZE4 = 45; SIZE5 = 19; SIZE6 = 3; SIZE7 = 36; SIZE8 = 9.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "BRAND = Brand#45",
+   "TYPE = MEDIUM POLISHED",
+   "SIZE1 = 49",
+   "SIZE2 = 14",
+   "SIZE3 = 23",
+   "SIZE4 = 45",
+   "SIZE5 = 19",
+   "SIZE6 = 3",
+   "SIZE7 = 36",
+   "SIZE8 = 9"
+  ]
+ },
+ {
+  "question_id": 17,
+  "db_id": "tpch",
+  "question": "The Small-Quantity-Order Revenue Query considers parts of a given brand and with a given container type and determines the average lineitem quantity of such parts ordered for all orders (past and pending) in the 7-year data- base. What would be the average yearly gross (undiscounted) loss in revenue if orders for these parts with a quantity of less than 20% of this average were no longer taken?\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. BRAND = 'Brand#MN' where MN is a two character string representing two numbers randomly and indepen- dently selected within [1 .. 5]; 2. CONTAINER is randomly selected within the list of 2-syllable strings defined for Containers in Clause 4.2.2.13.\n\nUse these parameter values: BRAND = Brand#23; CONTAINER = MED BOX.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "BRAND = Brand#23",
+   "CONTAINER = MED BOX"
+  ]
+ },
+ {
+  "question_id": 18,
+  "db_id": "tpch",
+  "question": "The Large Volume Customer Query finds a list of the top 100 customers who have ever placed large quantity orders. The query lists the customer name, customer key, the order key, date and total price and the quantity for the order.\n\nSubstitution parameters (from the TPC-H specification): Values for the following substitution parameter must be generated and used to build the executable query text: 1. QUANTITY is randomly selected within [312..315].\n\nUse these parameter values: QUANTITY = 300.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "QUANTITY = 300"
+  ]
+ },
+ {
+  "question_id": 19,
+  "db_id": "tpch",
+  "question": "The Discounted Revenue query finds the gross discounted revenue for all orders for three different types of parts that were shipped by air and delivered in person. Parts are selected based on the combination of specific brands, a list of containers, and a range of sizes.\n\nSubstitution parameters (from the TPC-H specification): 1. QUANTITY1 is randomly selected within [1..10]. 2. QUANTITY2 is randomly selected within [10..20]. 3. QUANTITY3 is randomly selected within [20..30]. 4. BRAND1, BRAND2, BRAND3 = 'Brand#MN' where each MN is a two character string representing two num- bers randomly and independently selected within [1 .. 5]\n\nUse these parameter values: QUANTITY1 = 1; QUANTITY2 = 10; QUANTITY3 = 20; BRAND1 = Brand#12; BRAND2 = Brand#23; BRAND3 = Brand#34.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "QUANTITY1 = 1",
+   "QUANTITY2 = 10",
+   "QUANTITY3 = 20",
+   "BRAND1 = Brand#12",
+   "BRAND2 = Brand#23",
+   "BRAND3 = Brand#34"
+  ]
+ },
+ {
+  "question_id": 20,
+  "db_id": "tpch",
+  "question": "The Potential Part Promotion query identifies suppliers who have an excess of a given part available; an excess is defined to be more than 50% of the parts like the given part that the supplier shipped in a given year for a given nation. Only parts whose names share a certain naming convention are considered.\n\nSubstitution parameters (from the TPC-H specification): 1. COLOR is randomly selected within the list of values defined for the generation of P_NAME. 2. DATE is the first of January of a randomly selected year within 1993..1997. 3. NATION is randomly selected within the list of values defined for N_NAME in Clause 4.2.3.\n\nUse these parameter values: COLOR = forest; DATE = 1994-01-01; NATION = CANADA.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "COLOR = forest",
+   "DATE = 1994-01-01",
+   "NATION = CANADA"
+  ]
+ },
+ {
+  "question_id": 21,
+  "db_id": "tpch",
+  "question": "The Suppliers Who Kept Orders Waiting query identifies suppliers, for a given nation, whose product was part of a multi-supplier order (with current status of 'F') where they were the only supplier who failed to meet the committed delivery date.\n\nSubstitution parameters (from the TPC-H specification): 1. NATION is randomly selected within the list of values defined for N_NAME in Clause 4.2.3.\n\nUse these parameter values: NATION = SAUDI ARABIA.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "NATION = SAUDI ARABIA"
+  ]
+ },
+ {
+  "question_id": 22,
+  "db_id": "tpch",
+  "question": "This query counts how many customers within a specific range of country codes have not placed orders for 7 years but who have a greater than average \u201cpositive\u201d account balance. It also reflects the magnitude of that balance. Country code is defined as the first two characters of c_phone.\n\nSubstitution parameters (from the TPC-H specification): 1. I1 \u2026 I7 are randomly selected without repetition from the possible values for Country code as defined in Clause 4.2.2.9.\n\nUse these parameter values: I1 = 13; I2 = 31; I3 = 23; I4 = 29; I5 = 30; I6 = 18; I7 = 17.",
+  "evidence": "",
+  "difficulty": "tpch",
+  "params": [
+   "I1 = 13",
+   "I2 = 31",
+   "I3 = 23",
+   "I4 = 29",
+   "I5 = 30",
+   "I6 = 18",
+   "I7 = 17"
+  ]
+ }
+]

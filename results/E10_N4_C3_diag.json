@@ -1,0 +1,865 @@
+{
+ "c0_db_s_mean": 929.1032044265108,
+ "c3_minus_c2_db_s": 37.72352461415976,
+ "c3_minus_c2_points": 4.060208213084854,
+ "top": [
+  {
+   "stmt": [
+    18,
+    3,
+    6
+   ],
+   "c2_db_s": 23.8366201002306,
+   "c3_db_s": 62.85003884028023,
+   "diff_s": 39.01341874004963,
+   "c2": [
+    {
+     "db_s": 23.625369395827875,
+     "t_start": 217.51160979270935,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 1
+    },
+    {
+     "db_s": 23.80901041487232,
+     "t_start": 217.81056213378906,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 1
+    },
+    {
+     "db_s": 24.075480489991605,
+     "t_start": 217.95968675613403,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 1
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 71.37656710203737,
+     "t_start": 207.6931345462799,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    },
+    {
+     "db_s": 73.61867542588152,
+     "t_start": 207.6964626312256,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    },
+    {
+     "db_s": 43.554873992921785,
+     "t_start": 207.70154237747192,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    }
+   ],
+   "key": "SELECT COUNT(*) FROM (SELECT l_orderkey FROM lineitem GROUP BY l_orderkey HAVING SUM(l_quantity) > 300) AS t"
+  },
+  {
+   "stmt": [
+    1,
+    3,
+    3
+   ],
+   "c2_db_s": 25.352981282010052,
+   "c3_db_s": 39.878228227375075,
+   "diff_s": 14.525246945365023,
+   "c2": [
+    {
+     "db_s": 30.170047560008243,
+     "t_start": 57.984946727752686,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    },
+    {
+     "db_s": 15.625992069020867,
+     "t_start": 57.019423484802246,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    },
+    {
+     "db_s": 30.26290421700105,
+     "t_start": 58.16766309738159,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 29.767389346146956,
+     "t_start": 57.85379385948181,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    },
+    {
+     "db_s": 30.47601333912462,
+     "t_start": 58.04573583602905,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    },
+    {
+     "db_s": 59.39128199685365,
+     "t_start": 58.27256727218628,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    }
+   ],
+   "key": "SELECT l_returnflag, l_linestatus, SUM(l_quantity) AS sum_qty, SUM(l_extendedprice) AS sum_base_price, SUM(l_extendedprice * (1 - l_discount)) AS sum_disc_price, SUM(l_extendedprice * (1 - l_discount) * (1 + l_tax)) AS sum_charge, AVG(l_quantity) AS avg_qty, AVG(l_extendedprice) AS avg_price, AVG(l_"
+  },
+  {
+   "stmt": [
+    12,
+    2,
+    6
+   ],
+   "c2_db_s": 3.6575352458748966,
+   "c3_db_s": 8.477657109343758,
+   "diff_s": 4.820121863468861,
+   "c2": [
+    {
+     "db_s": 3.6253497328143567,
+     "t_start": 119.9312174320221,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 3.6801659429911524,
+     "t_start": 119.94905734062195,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 3.667090061819181,
+     "t_start": 119.90025877952576,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 3.5100784997921437,
+     "t_start": 119.86161017417908,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 11.08906517107971,
+     "t_start": 119.97122883796692,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 10.833827657159418,
+     "t_start": 119.88969612121582,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT l_shipmode, SUM(CASE WHEN o_orderpriority = '1-URGENT' OR o_orderpriority = '2-HIGH' THEN 1 ELSE 0 END) AS high_line_count, SUM(CASE WHEN o_orderpriority <> '1-URGENT' AND o_orderpriority <> '2-HIGH' THEN 1 ELSE 0 END) AS low_line_count FROM lineitem, orders WHERE l_orderkey = o_orderkey AND "
+  },
+  {
+   "stmt": [
+    21,
+    0,
+    12
+   ],
+   "c2_db_s": 5.098358014055218,
+   "c3_db_s": 8.819609254288176,
+   "diff_s": 3.7212512402329585,
+   "c2": [
+    {
+     "db_s": 5.149334138026461,
+     "t_start": 24.497768878936768,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 5.137819721130654,
+     "t_start": 24.231407165527344,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 5.007920183008537,
+     "t_start": 28.506587266921997,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 8.292640757979825,
+     "t_start": 23.95029044151306,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 8.354021826991811,
+     "t_start": 24.058910608291626,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 9.812165177892894,
+     "t_start": 23.936745166778564,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT s_name, COUNT(*) AS numwait FROM supplier, lineitem AS l1, orders, nation WHERE s_suppkey = l1.l_suppkey AND o_orderkey = l1.l_orderkey AND o_orderstatus = 'F' AND l1.l_receiptdate > l1.l_commitdate AND EXISTS(SELECT * FROM lineitem AS l2 WHERE l2.l_orderkey = l1.l_orderkey AND l2.l_suppkey <"
+  },
+  {
+   "stmt": [
+    14,
+    1,
+    4
+   ],
+   "c2_db_s": 2.4313660680005946,
+   "c3_db_s": 4.4804478479394065,
+   "diff_s": 2.049081779938812,
+   "c2": [
+    {
+     "db_s": 2.42495010397397,
+     "t_start": 331.1248996257782,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.480585874058306,
+     "t_start": 331.1290855407715,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.3885622259695083,
+     "t_start": 331.1383321285248,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 2.3891937658190727,
+     "t_start": 331.13355565071106,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.4552852779161185,
+     "t_start": 331.13792967796326,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 8.59686450008303,
+     "t_start": 331.14204835891724,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT 100.00 * SUM(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice * (1 - l_discount) ELSE 0 END) / SUM(l_extendedprice * (1 - l_discount)) AS promo_revenue FROM lineitem, part WHERE l_partkey = p_partkey AND l_shipdate >= CAST('1995-09-01' AS DATE) AND l_shipdate < CAST('1995-09-01' AS DATE) +"
+  },
+  {
+   "stmt": [
+    13,
+    3,
+    3
+   ],
+   "c2_db_s": 14.77090589236468,
+   "c3_db_s": 16.708903739616897,
+   "diff_s": 1.9379978472522161,
+   "c2": [
+    {
+     "db_s": 14.407022472005337,
+     "t_start": 359.96894907951355,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 5
+    },
+    {
+     "db_s": 15.30460531101562,
+     "t_start": 360.3682904243469,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 5
+    },
+    {
+     "db_s": 14.601089894073084,
+     "t_start": 360.33592557907104,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 5
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 13.768461941042915,
+     "t_start": 360.32881331443787,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 5
+    },
+    {
+     "db_s": 17.81971549987793,
+     "t_start": 360.2123804092407,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 5
+    },
+    {
+     "db_s": 18.538533777929842,
+     "t_start": 360.32840037345886,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 5
+    }
+   ],
+   "key": "SELECT c_count, COUNT(*) AS custdist FROM (SELECT c_custkey, COUNT(o_orderkey) AS c_count FROM customer LEFT OUTER JOIN orders ON c_custkey = o_custkey AND o_comment NOT LIKE '%special%requests%' GROUP BY c_custkey) AS c_orders GROUP BY c_count ORDER BY custdist DESC, c_count DESC LIMIT 20"
+  },
+  {
+   "stmt": [
+    18,
+    2,
+    4
+   ],
+   "c2_db_s": 32.70972611910353,
+   "c3_db_s": 33.850435979664326,
+   "diff_s": 1.140709860560797,
+   "c2": [
+    {
+     "db_s": 32.617196075152606,
+     "t_start": 202.76168084144592,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 4
+    },
+    {
+     "db_s": 32.66573806502856,
+     "t_start": 202.7817587852478,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 4
+    },
+    {
+     "db_s": 32.846244217129424,
+     "t_start": 202.91980457305908,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 4
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 35.08489056909457,
+     "t_start": 202.67006373405457,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 4
+    },
+    {
+     "db_s": 32.838173631811514,
+     "t_start": 202.87653589248657,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 4
+    },
+    {
+     "db_s": 33.628243738086894,
+     "t_start": 203.02373027801514,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 4
+    }
+   ],
+   "key": "SELECT c_name, c_custkey, o_orderkey, o_orderdate, o_totalprice, SUM(l_quantity) AS sum_qty FROM customer, orders, lineitem WHERE o_orderkey IN (SELECT l_orderkey FROM lineitem GROUP BY l_orderkey HAVING SUM(l_quantity) > 300) AND c_custkey = o_custkey AND o_orderkey = l_orderkey GROUP BY c_name, c_"
+  },
+  {
+   "stmt": [
+    14,
+    2,
+    4
+   ],
+   "c2_db_s": 0.003284919774159789,
+   "c3_db_s": 0.8284477040482064,
+   "diff_s": 0.8251627842740467,
+   "c2": [
+    {
+     "db_s": 0.004213211126625538,
+     "t_start": 337.740008354187,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 0.0015866539906710386,
+     "t_start": 337.7400438785553,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 0.004054894205182791,
+     "t_start": 337.7384629249573,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 0.0037899520248174667,
+     "t_start": 337.7399115562439,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 0.0041337821166962385,
+     "t_start": 337.7424786090851,
+     "reuse": 1,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.4774193780031055,
+     "t_start": 337.7394280433655,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 2
+    }
+   ],
+   "key": "SELECT 100.00 * SUM(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice * (1 - l_discount) ELSE 0 END) / SUM(l_extendedprice * (1 - l_discount)) AS promo_revenue FROM lineitem, part WHERE l_partkey = p_partkey AND l_shipdate >= CAST('1995-09-01' AS DATE) AND l_shipdate < CAST('1995-09-01' AS DATE) +"
+  },
+  {
+   "stmt": [
+    18,
+    1,
+    3
+   ],
+   "c2_db_s": 38.55861043060819,
+   "c3_db_s": 39.371465341653675,
+   "diff_s": 0.8128549110454841,
+   "c2": [
+    {
+     "db_s": 38.661180363968015,
+     "t_start": 196.08896565437317,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 38.29572166292928,
+     "t_start": 196.08936285972595,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 38.71892926492728,
+     "t_start": 196.0873589515686,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 37.786896265111864,
+     "t_start": 196.07903385162354,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 38.30265318299644,
+     "t_start": 196.0870566368103,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 42.024846576852724,
+     "t_start": 196.09106254577637,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT c_name, c_custkey, o_orderkey, o_orderdate, o_totalprice, SUM(l_quantity) AS quantity FROM customer, orders, lineitem WHERE o_orderkey IN (SELECT l_orderkey FROM lineitem GROUP BY l_orderkey HAVING SUM(l_quantity) > 300) AND c_custkey = o_custkey AND o_orderkey = l_orderkey GROUP BY c_name, c"
+  },
+  {
+   "stmt": [
+    15,
+    2,
+    4
+   ],
+   "c2_db_s": 2.816932778339833,
+   "c3_db_s": 3.499014072973902,
+   "diff_s": 0.6820812946340689,
+   "c2": [
+    {
+     "db_s": 2.821745672961697,
+     "t_start": 231.3777196407318,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.8186770789325237,
+     "t_start": 231.37780785560608,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.8103755831252784,
+     "t_start": 231.38048791885376,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 3.1431531431153417,
+     "t_start": 231.3741385936737,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 3.409128046827391,
+     "t_start": 231.3839774131775,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 3.9447610289789736,
+     "t_start": 231.3809299468994,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "WITH revenue0 AS (SELECT l_suppkey AS supplier_no, SUM(l_extendedprice * (1 - l_discount)) AS total_revenue FROM lineitem WHERE l_shipdate >= CAST('1996-01-01' AS DATE) AND l_shipdate < CAST('1996-01-01' AS DATE) + INTERVAL '3 MONTHS' GROUP BY l_suppkey) SELECT s.s_suppkey, s.s_name, s.s_address, s."
+  }
+ ],
+ "bottom": [
+  {
+   "stmt": [
+    21,
+    0,
+    10
+   ],
+   "c2_db_s": 6.626815134348969,
+   "c3_db_s": 5.173548420735945,
+   "diff_s": -1.453266713613024,
+   "c2": [
+    {
+     "db_s": 5.485391037072986,
+     "t_start": 17.67688298225403,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 5.470642121974379,
+     "t_start": 17.42061996459961,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 8.92441224399954,
+     "t_start": 18.246937036514282,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 5.2002182030119,
+     "t_start": 17.410310983657837,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 5.222735990071669,
+     "t_start": 17.49650526046753,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 5.0976910691242665,
+     "t_start": 17.498756408691406,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT COUNT(*) FROM (SELECT s_name FROM supplier, lineitem AS l1, orders, nation WHERE s_suppkey = l1.l_suppkey AND o_orderkey = l1.l_orderkey AND o_orderstatus = 'F' AND l1.l_receiptdate > l1.l_commitdate AND EXISTS(SELECT * FROM lineitem AS l2 WHERE l2.l_orderkey = l1.l_orderkey AND l2.l_suppkey "
+  },
+  {
+   "stmt": [
+    15,
+    1,
+    5
+   ],
+   "c2_db_s": 2.1978810789684453,
+   "c3_db_s": 0.002099784789606929,
+   "diff_s": -2.1957812941788384,
+   "c2": [
+    {
+     "db_s": 2.194581456016749,
+     "t_start": 227.41117024421692,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.2213587118312716,
+     "t_start": 227.4192078113556,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.1777030690573156,
+     "t_start": 227.41643810272217,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 0.002108441200107336,
+     "t_start": 227.41473531723022,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    },
+    {
+     "db_s": 0.0019311890937387943,
+     "t_start": 227.41855573654175,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    },
+    {
+     "db_s": 0.002259724074974656,
+     "t_start": 227.4126079082489,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT MAX(l_shipdate), MIN(l_shipdate) FROM lineitem"
+  },
+  {
+   "stmt": [
+    18,
+    3,
+    3
+   ],
+   "c2_db_s": 2.570326570964729,
+   "c3_db_s": 0.0011212302682300408,
+   "diff_s": -2.5692053406964988,
+   "c2": [
+    {
+     "db_s": 2.274977297987789,
+     "t_start": 212.67358255386353,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.681961370864883,
+     "t_start": 212.56385135650635,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 2.7540410440415144,
+     "t_start": 212.63899564743042,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 0.0009811918716877699,
+     "t_start": 205.12273454666138,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    },
+    {
+     "db_s": 0.001008970895782113,
+     "t_start": 205.12468004226685,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    },
+    {
+     "db_s": 0.0013735280372202396,
+     "t_start": 205.12835597991943,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT MAX(l_quantity), MIN(l_quantity) FROM lineitem"
+  },
+  {
+   "stmt": [
+    18,
+    3,
+    1
+   ],
+   "c2_db_s": 7.505427084940796,
+   "c3_db_s": 0.0013399000745266676,
+   "diff_s": -7.504087184866269,
+   "c2": [
+    {
+     "db_s": 7.55181897780858,
+     "t_start": 204.36243081092834,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 7.444730598013848,
+     "t_start": 204.36078643798828,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 7.51973167899996,
+     "t_start": 204.36257076263428,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 0.0013073980808258057,
+     "t_start": 204.3632025718689,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    },
+    {
+     "db_s": 0.0013626660220324993,
+     "t_start": 204.36258697509766,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    },
+    {
+     "db_s": 0.0013496361207216978,
+     "t_start": 204.36493468284607,
+     "reuse": 1,
+     "superset": 1,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT l_quantity, COUNT(*) FROM lineitem WHERE l_quantity >= 300 GROUP BY l_quantity ORDER BY l_quantity LIMIT 20"
+  },
+  {
+   "stmt": [
+    1,
+    1,
+    3
+   ],
+   "c2_db_s": 33.48449313128367,
+   "c3_db_s": 18.835069305651512,
+   "diff_s": -14.649423825632159,
+   "c2": [
+    {
+     "db_s": 20.5411081740167,
+     "t_start": 55.93779540061951,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 59.42101337690838,
+     "t_start": 57.045252323150635,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 20.491357842925936,
+     "t_start": 55.81297516822815,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "c3": [
+    {
+     "db_s": 20.283531269989908,
+     "t_start": 55.90177297592163,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 20.52602843986824,
+     "t_start": 55.90387678146362,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    },
+    {
+     "db_s": 15.695648207096383,
+     "t_start": 57.22102761268616,
+     "reuse": 0,
+     "superset": 0,
+     "exists": 0
+    }
+   ],
+   "key": "SELECT l_returnflag, l_linestatus, SUM(l_extendedprice) AS sum_qty, SUM(l_extendedprice * (1 - l_discount)) AS sum_base_price, SUM(l_extendedprice * (1 - l_discount) * (1 + l_tax)) AS sum_disc_price, AVG(l_quantity) AS avg_qty, AVG(l_extendedprice) AS avg_price, AVG(l_discount) AS avg_disc, COUNT(*)"
+  }
+ ],
+ "without_top_points": -0.13883216845496302
+}

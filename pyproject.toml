@@ -1,0 +1,10 @@
+[project]
+name = "ds4ai"
+version = "0.0.1"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "pyarrow",
+  "matplotlib",
+]

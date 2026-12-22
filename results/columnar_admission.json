@@ -1,0 +1,107 @@
+{
+ "N4": {
+  "log": "events_v3_sf10_n4_cost.csv",
+  "built": 72,
+  "pass_k1": 72,
+  "k1": {
+   "kept_share": 1.0,
+   "saving_share": 1.0
+  },
+  "k5": {
+   "kept_share": 0.9583333333333334,
+   "saving_share": 1.0
+  },
+  "k18.7": {
+   "kept_share": 0.875,
+   "saving_share": 0.9972207152960595
+  },
+  "k50": {
+   "kept_share": 0.875,
+   "saving_share": 0.9972207152960595
+  }
+ },
+ "N16": {
+  "log": "events_e5_n16.csv",
+  "built": 207,
+  "pass_k1": 206,
+  "k1": {
+   "kept_share": 1.0,
+   "saving_share": 1.0
+  },
+  "k5": {
+   "kept_share": 0.970873786407767,
+   "saving_share": 0.9998770828108855
+  },
+  "k18.7": {
+   "kept_share": 0.9223300970873787,
+   "saving_share": 0.9447980316689305
+  },
+  "k50": {
+   "kept_share": 0.9029126213592233,
+   "saving_share": 0.9447980316689305
+  }
+ },
+ "DS4": {
+  "log": "events_e4_ds4.csv",
+  "built": 783,
+  "pass_k1": 777,
+  "k1": {
+   "kept_share": 1.0,
+   "saving_share": 1.0
+  },
+  "k5": {
+   "kept_share": 0.9562419562419563,
+   "saving_share": 0.9955709790324271
+  },
+  "k18.7": {
+   "kept_share": 0.8571428571428571,
+   "saving_share": 0.9467762817041683
+  },
+  "k50": {
+   "kept_share": 0.7387387387387387,
+   "saving_share": 0.7171918865610913
+  }
+ },
+ "DS4b": {
+  "log": "events_e5_ds4b.csv",
+  "built": 681,
+  "pass_k1": 665,
+  "k1": {
+   "kept_share": 1.0,
+   "saving_share": 1.0
+  },
+  "k5": {
+   "kept_share": 0.9323308270676691,
+   "saving_share": 0.8467806992745406
+  },
+  "k18.7": {
+   "kept_share": 0.8090225563909774,
+   "saving_share": 0.759000883361355
+  },
+  "k50": {
+   "kept_share": 0.7669172932330827,
+   "saving_share": 0.6382232510220591
+  }
+ },
+ "H4o": {
+  "log": "events_e7_h4o.csv",
+  "built": 309,
+  "pass_k1": 303,
+  "k1": {
+   "kept_share": 1.0,
+   "saving_share": 1.0
+  },
+  "k5": {
+   "kept_share": 0.9570957095709571,
+   "saving_share": 0.9993079977137844
+  },
+  "k18.7": {
+   "kept_share": 0.8976897689768977,
+   "saving_share": 0.9054750966436472
+  },
+  "k50": {
+   "kept_share": 0.8679867986798679,
+   "saving_share": 0.9015517145489315
+  }
+ }
+}

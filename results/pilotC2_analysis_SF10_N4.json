@@ -1,0 +1,88 @@
+{
+ "run": "runs/agentdb_tpch/SF10_N4/20261005_093229",
+ "N": 4,
+ "tasks": 22,
+ "attempts": 88,
+ "sql_per_attempt_mean": 5.7727272727272725,
+ "meta_query_frac": 0.5551181102362205,
+ "accuracy_per_attempt": 0.841,
+ "best_of_N_accuracy": 0.955,
+ "redundancy_all": {
+  "tasks": 22,
+  "R_exact_median": 0.16695652173913045,
+  "R_exact_mean": 0.190442744196553,
+  "distinct_subplan_frac_by_k_median": {
+   "1": 0.772,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 0.667
+  },
+  "db_time_saved_by_ideal_exact_cache_frac": 0.2268355911921545,
+  "SaveExact_per_task_median": 0.013490765307920337
+ },
+ "redundancy_no_meta": {
+  "tasks": 22,
+  "R_exact_median": 0.1464285714285714,
+  "R_exact_mean": 0.15605036855036855,
+  "distinct_subplan_frac_by_k_median": {
+   "1": 0.75,
+   "2": 1.0,
+   "3": 1.0,
+   "4": 1.0,
+   "5": 1.0,
+   "6": 1.0,
+   "7": 0.667
+  },
+  "db_time_saved_by_ideal_exact_cache_frac": 0.22687963555484894,
+  "SaveExact_per_task_median": 0.004115120677040054
+ },
+ "redundancy_incl_final": {
+  "tasks": 22,
+  "R_exact_median": 0.21980676328502413,
+  "R_exact_mean": 0.2607742060929888,
+  "distinct_subplan_frac_by_k_median": {
+   "1": 0.716,
+   "2": 0.714,
+   "3": 0.6,
+   "4": 0.714,
+   "5": 0.571,
+   "6": 0.667,
+   "7": 0.429
+  },
+  "db_time_saved_by_ideal_exact_cache_frac": 0.3853532372310433,
+  "SaveExact_per_task_median": 0.4299459240326634
+ },
+ "redundancy_incl_final_dedup": {
+  "tasks": 22,
+  "R_exact_median": 0.19047619047619047,
+  "R_exact_mean": 0.21535079584642752,
+  "distinct_subplan_frac_by_k_median": {
+   "1": 0.737,
+   "2": 1.0,
+   "3": 0.75,
+   "4": 0.75,
+   "5": 0.714,
+   "6": 0.75,
+   "7": 0.5
+  },
+  "db_time_saved_by_ideal_exact_cache_frac": 0.26739618945073285,
+  "SaveExact_per_task_median": 0.3001193307618467
+ },
+ "db_share_incl_final_dedup_median": 0.5290485296827303,
+ "db_share_incl_final_dedup_p90": 0.8841683996628621,
+ "db_share_incl_final_median": 0.5903883574297083,
+ "db_share_incl_final_p90": 0.8921467411474803,
+ "cross_task_same_db_dup_frac_median": 0.23357664233576647,
+ "db_share_median": 0.32335307475129005,
+ "db_share_p90": 0.7724141742289035,
+ "db_share_max": 0.9477949552709408,
+ "db_share_median_by_db": {
+  "tpch": 0.3234
+ },
+ "db_time_total_s": 553.72745855432,
+ "llm_time_total_s": 419.5868284702301,
+ "cost_usd": 0.118552698
+}

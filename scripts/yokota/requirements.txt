@@ -1,0 +1,5 @@
+psycopg2-binary
+duckdb==1.5.5
+numpy
+pandas
+sqlglot

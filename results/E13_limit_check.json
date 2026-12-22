@@ -1,0 +1,85 @@
+{
+ "N4": {
+  "c0_leave_one_out_per_run": [
+   14,
+   14,
+   14,
+   14,
+   14,
+   14
+  ],
+  "limit_diffs_per_run": {
+   "C1i_r1": 14,
+   "C1i_r2": 11,
+   "C1i_r3": 14,
+   "C1icl_r1": 14,
+   "C1icl_r2": 13,
+   "C1icl_r3": 14,
+   "C6_r1": 13,
+   "C6_r2": 14,
+   "C6_r3": 13,
+   "C6cl_r1": 13,
+   "C6cl_r2": 13,
+   "C6cl_r3": 14
+  },
+  "ordered_limit_diffs": {},
+  "explain_diffs": 0,
+  "true_mismatches": []
+ },
+ "N16": {
+  "c0_leave_one_out_per_run": [
+   27,
+   27,
+   27,
+   27,
+   27,
+   27
+  ],
+  "limit_diffs_per_run": {
+   "C1i_r1": 27,
+   "C1i_r2": 27,
+   "C1i_r3": 27,
+   "C1icl_r1": 27,
+   "C1icl_r2": 27,
+   "C1icl_r3": 27,
+   "C6_r1": 27,
+   "C6_r2": 27,
+   "C6_r3": 27,
+   "C6cl_r1": 27,
+   "C6cl_r2": 26,
+   "C6cl_r3": 27
+  },
+  "ordered_limit_diffs": {},
+  "explain_diffs": 0,
+  "true_mismatches": []
+ },
+ "DS4b": {
+  "c0_leave_one_out_per_run": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "limit_diffs_per_run": {
+   "C1i_r1": 2,
+   "C1i_r2": 1,
+   "C1i_r3": 1,
+   "C1icl_r1": 1,
+   "C1icl_r2": 1,
+   "C1icl_r3": 2,
+   "C6_r1": 1,
+   "C6_r2": 1,
+   "C6_r3": 1,
+   "C6cl_r1": 2,
+   "C6cl_r2": 1,
+   "C6cl_r3": 1
+  },
+  "ordered_limit_diffs": {
+   "SELECT i_category, i_class, i_brand, i_brand_id FROM item WHERE i_category IS NOT NULL GROUP BY i_category, i_class, i_brand, i_brand_id ORDER BY RANDOM() LIMIT 30": 12
+  },
+  "explain_diffs": 0,
+  "true_mismatches": []
+ }
+}

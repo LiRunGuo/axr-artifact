@@ -1,0 +1,29 @@
+% Fig. layers: what each reuse layer adds, per workload (data: figures/layers.dat, written by tools/make_evalfigs.py)
+\begin{tikzpicture}
+  \begin{axis}[width=0.99\columnwidth, height=4.9cm, xmin=0, xmax=58, ymin=-0.7, ymax=11.7, y dir=reverse,
+      ytick={0,...,11}, yticklabels from table={figures/layers.dat}{workload},
+      xlabel={Reduction of database time vs.\ \cfg{PG} (\%)}, xtick={0,10,...,50}, xmajorgrids, grid style={black!12},
+      axis x line*=bottom, axis y line*=left, ytick style={draw=none}, axis line style={black!50},
+      ticklabel style={font=\scriptsize}, label style={font=\scriptsize}, xlabel style={yshift=2pt},
+      legend style={at={(0.44,1.02)}, anchor=south, legend columns=3, font=\scriptsize, draw=none, /tikz/every even column/.append style={column sep=5pt}},
+      legend image code/.code={\draw[#1] (0cm,0cm) -- (0.32cm,0cm);}]
+    \addplot[draw=none, forget plot] coordinates {(0,0)};
+    \addlegendimage{black!45, line width=3.2pt}\addlegendentry{\cfg{Stmt}}
+    \addlegendimage{cbBlue, line width=3.2pt}\addlegendentry{+ in-flight sharing}
+    \addlegendimage{cbOrange, line width=3.2pt}\addlegendentry{+ subtree reuse (\sys)}
+    \pgfplotstableread{figures/layers.dat}\layerstab
+    \pgfplotsinvokeforeach{0,...,11}{%
+      \pgfplotstablegetelem{#1}{stmt}\of\layerstab \edef\vs{\pgfplotsretval}%
+      \pgfplotstablegetelem{#1}{sh}\of\layerstab \edef\vh{\pgfplotsretval}%
+      \pgfplotstablegetelem{#1}{axr}\of\layerstab \edef\va{\pgfplotsretval}%
+      \edef\seg{\noexpand\draw[black!45, line width=3.2pt] (axis cs:0,#1) -- (axis cs:\vs,#1);
+        \noexpand\draw[cbBlue, line width=3.2pt] (axis cs:\vs,#1) -- (axis cs:\vh,#1);
+        \ifdim\va pt>\vh pt \noexpand\draw[cbOrange, line width=3.2pt] (axis cs:\vh,#1) -- (axis cs:\va,#1);\fi
+        \noexpand\draw[black, line width=0.7pt] (axis cs:\va,#1-0.36) -- (axis cs:\va,#1+0.36);
+        \noexpand\node[anchor=west, font=\noexpand\tiny, inner sep=1.5pt] at (axis cs:{max(\vh,\va)},#1)
+          {\noexpand\pgfmathprintnumber[fixed, fixed zerofill, precision=1]{\va}};}%
+      \seg}
+    \draw[black!30] (axis cs:0,1.5) -- (axis cs:58,1.5);
+    \draw[black!30] (axis cs:0,4.5) -- (axis cs:58,4.5);
+  \end{axis}
+\end{tikzpicture}

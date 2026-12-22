@@ -1,0 +1,58 @@
+{
+ "run": "runs/agentdb/N16/20260927_105135",
+ "N": 16,
+ "tasks": 30,
+ "attempts": 480,
+ "sql_per_attempt_mean": 5.864583333333333,
+ "meta_query_frac": 0.41953818827708705,
+ "accuracy_per_attempt": 0.423,
+ "best_of_N_accuracy": 0.567,
+ "redundancy_all": {
+  "tasks": 30,
+  "R_exact_median": 0.41026315789473683,
+  "R_exact_mean": 0.4286688697650289,
+  "distinct_subplan_frac_by_k_median": {
+   "0": 1.0,
+   "1": 0.534,
+   "2": 0.76,
+   "3": 1.0,
+   "4": 0.978,
+   "5": 1.0
+  },
+  "db_time_saved_by_ideal_exact_cache_frac": 0.24373953264540454
+ },
+ "redundancy_no_meta": {
+  "tasks": 30,
+  "R_exact_median": 0.3912037037037037,
+  "R_exact_mean": 0.40158083434685216,
+  "distinct_subplan_frac_by_k_median": {
+   "0": 1.0,
+   "1": 0.5,
+   "2": 0.76,
+   "3": 1.0,
+   "4": 0.978,
+   "5": 1.0
+  },
+  "db_time_saved_by_ideal_exact_cache_frac": 0.23462194752328927
+ },
+ "cross_task_same_db_dup_frac_median": 0.05555555555555558,
+ "db_share_median": 0.005119726495322305,
+ "db_share_p90": 0.18492774505333123,
+ "db_share_max": 0.909618536569733,
+ "db_share_median_by_db": {
+  "california_schools": 0.0056,
+  "card_games": 0.1346,
+  "codebase_community": 0.231,
+  "debit_card_specializing": 0.0058,
+  "european_football_2": 0.0064,
+  "financial": 0.0039,
+  "formula_1": 0.0037,
+  "student_club": 0.0036,
+  "superhero": 0.0042,
+  "thrombosis_prediction": 0.0049,
+  "toxicology": 0.0042
+ },
+ "db_time_total_s": 191.30553350877017,
+ "llm_time_total_s": 2424.0813915729523,
+ "cost_usd": 0.276187758
+}
