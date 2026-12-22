@@ -97,3 +97,12 @@ commit (§4.6), which acts on `COMMIT PREPARED`; no workload issues that stateme
 
 Absolute paths and host names of the machines we used are replaced by `<repo>`, `<home>`, `<data>`, `<tmp>` and
 `N-server`; nothing else in the raw files was changed.
+
+## License
+
+The code, recordings and results in this artifact are released under the MIT license (`LICENSE`). The license does not
+cover TPC material. The TPC-H questions in `data/datasets/tpch/tasks.json`, which the recordings repeat, are taken from
+the TPC Benchmark H Standard Specification, Revision 3.0.1, (c) 1993-2022 Transaction Processing Performance Council, and
+the TPC-DS questions and the reference queries derive from the TPC specifications; they remain subject to the TPC's
+terms, stated in the legal notice of each specification. TPC Benchmark, TPC-H and TPC-DS are trademarks of the
+Transaction Processing Performance Council.
